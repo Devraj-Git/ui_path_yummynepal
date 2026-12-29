@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ClqGQiGVuUWB-ll4BiRtKQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com" DesignTimeRectangle="58, 354, 411, 231" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='projects-grid-new-project-button' tag='BUTTON' type='button' /&gt;" Guid="56b4afc8-b1e7-4d1d-927e-a4868d3916a8" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - AI Creative Studio for Video, Images &amp;amp; Custom Tools' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="72f29fca3ffdce1b2f2f6f2cfffd95cc.jpg" xmlns="">07C9a89jm5kqwyj4iVhFRQQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

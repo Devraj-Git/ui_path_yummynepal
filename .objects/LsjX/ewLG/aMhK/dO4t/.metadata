@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Relax Cafe · Visited li…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "dO4tDfGD-0KzUQnm8hCSqQ",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/dO4tDfGD-0KzUQnm8hCSqQ",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/aMhKUUxGn0mqQ2knu4tzDQ",
+  "Created": "2026-12-28T14:56:03.7698185Z",
+  "Updated": "2026-12-28T14:56:03.7698185Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

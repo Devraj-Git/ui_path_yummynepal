@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="q-t7j3UTJECDFU21fdRxog" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="969, 182, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='content_copy' parentid='mat-expansion-panel-header-0' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='content_copy' /&gt;" Guid="10cfdf99-b634-4350-b1f1-5806599ab07c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="962, 175, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Copy code to clipboard' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger ms-button-borderless ms-button-icon ng-star-inserted' aaname='content_copy' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='content_copy' /&gt;" Guid="a19e36db-abd6-425f-b274-20a838f157ee" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e38f9457b58c93ae970989cf35be1049.jpg" xmlns="">048Wikhbn50i1FKDTKzAVNQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

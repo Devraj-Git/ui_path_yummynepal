@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V1wZrzGlZEezASIeaPwmgg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com/project/0a2fe4cb-d6ad-47a3-9e3e-484d2b1c4100" DesignTimeRectangle="240, 171, 758, 557" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;aisandbox-root&amp;gt;main&amp;gt;flow-project-shell&amp;gt;flow-project-page&amp;gt;div&amp;gt;flow-project-sidenav-container&amp;gt;mat-sidenav-container&amp;gt;mat-sidenav-content&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='main-content' tag='DIV' /&gt;" Guid="e651d176-633f-4339-b7ba-c54eff51b4fe" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 16:00' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0405d26f34e4f90ce8ccc02bd80fe479.jpg" xmlns="">0QL36m5HI502Adtlrqy3scw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Edit",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "4xWnJPXAnESNL9kZ0LsaeA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/4xWnJPXAnESNL9kZ0LsaeA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-27T16:50:07.5283928Z",
+  "Updated": "2026-12-27T16:50:07.5283928Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

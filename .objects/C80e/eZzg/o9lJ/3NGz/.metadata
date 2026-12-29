@@ -1,0 +1,14 @@
+﻿{
+  "Name": "@supports (colorcolor(…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "3NGzsSGpfEK8DB6PkJBFHg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/3NGzsSGpfEK8DB6PkJBFHg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg",
+  "Created": "2026-12-27T14:34:59.9056934Z",
+  "Updated": "2026-12-27T14:34:59.9056934Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

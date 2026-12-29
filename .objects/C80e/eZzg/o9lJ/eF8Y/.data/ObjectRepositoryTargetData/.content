@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EIrghEHg90uXTlKUsORJkw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="419, 492, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='thumb_up' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='thumb_up' /&gt;" Guid="a9a49caf-4812-4963-bb2a-e970d8e9503e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="412, 485, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger response-feedback-button ms-button-borderless ms-button-icon ng-star-inserted' aaname='thumb_up' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='thumb_up' /&gt;" Guid="1f8e21dc-2155-464a-908d-52f9310a2e5b" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4ab88d72ec858550ab2c403ddc82a095.jpg" xmlns="">0EOiY4BiMF067L2cHr269qQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

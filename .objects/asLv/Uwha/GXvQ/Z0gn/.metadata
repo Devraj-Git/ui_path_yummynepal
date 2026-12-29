@@ -1,0 +1,14 @@
+﻿{
+  "Name": "thumb_up",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Z0gnIW1AtE2eQls5tKub1g",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/Z0gnIW1AtE2eQls5tKub1g",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/GXvQD9YsCUSTyqDfwtoSqg",
+  "Created": "2026-12-28T15:35:26.2681258Z",
+  "Updated": "2026-12-28T15:35:26.2681258Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

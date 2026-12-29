@@ -1,0 +1,14 @@
+﻿{
+  "Name": "click structured output button",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "kKOc7k0ETk6XsTElMrjIPA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/kKOc7k0ETk6XsTElMrjIPA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg",
+  "Created": "2026-12-27T15:46:19.4652475Z",
+  "Updated": "2026-12-27T15:46:19.4652475Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "yummynepal",
+  "Type": "Screen",
+  "Id": "eoU0FiwUEEeb9iETu3Zcsg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/vacmXJEiEUCVqYO8YNyf4w",
+  "Created": "2026-12-27T16:50:06.9459865Z",
+  "Updated": "2026-12-27T16:50:06.9459865Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DMsqM4UeQE26h4ed1eI2_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com/project/0167f2bd-6fc0-4fb1-9c9c-5a2ec9d8f064" DesignTimeRectangle="268, 239, 32, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='loading-percentage' parentid='main-content' tag='DIV' /&gt;" Guid="ec38fa21-1536-4a6d-9b6d-57d794306e52" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 16:39' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a00aa9e0581c77ce388ce7d118ae06ba.jpg" xmlns="">05-YyPL0UyUisDT_6UQ7elA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

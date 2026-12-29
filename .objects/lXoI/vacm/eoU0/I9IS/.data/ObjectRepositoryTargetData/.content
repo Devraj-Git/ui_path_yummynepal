@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wwTpBLS0lkiIehh4O2JV8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="yummynepal.com/directory/780" DesignTimeRectangle="865, 207, 93, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Ready for AI' tag='BUTTON' /&gt;" Guid="f51463a2-9938-49e0-9829-f8c9a92ddf19" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d7edc667a13a050e6871b571a7a8077f.jpg" xmlns="">0-jJHOQ_O30qH5bzPgY6FkA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

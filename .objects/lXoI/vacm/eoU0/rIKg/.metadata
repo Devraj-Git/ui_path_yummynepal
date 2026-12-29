@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Import menu",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "rIKgxilfPkmzB1Llcx4d0A",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/rIKgxilfPkmzB1Llcx4d0A",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-27T16:54:38.2488093Z",
+  "Updated": "2026-12-27T16:54:38.2488093Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

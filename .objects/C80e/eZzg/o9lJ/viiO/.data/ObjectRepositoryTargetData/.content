@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GkccEsoJiUujEUUY2IDT6A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="1096, 601, 243, 36" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='mat-option-3' tag='MAT-OPTION' /&gt;" Guid="34c86d90-f558-444d-a7f8-ba975caa1bc3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="42c14c7a719dfe51dde845992aa12d6a.jpg" xmlns="">0wHMULHvAN0KDTndOIasCHQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

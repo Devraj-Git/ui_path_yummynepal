@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zu-8KWc4OkKk3AeV-8NgFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/maps/@27.7250048,85.3344256,13z" CVScreenId="616f0cc9-f531-4785-8ae3-7247e20ac215" CvTextArea="119, 126, 136, 18" CvTextArgument="Search Google Maps" CvType="Text" DesignTimeRectangle="120, 122, 262, 24" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='ucc-1' tag='INPUT' type='' class='UGojuc fontBodyMedium EmSKud lpggsf ' aaname='Search Google Maps' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4fe71af7-eb91-4269-ad2c-74034bc7dd1a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Maps' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="616f0cc9-f531-4785-8ae3-7247e20ac215" CvTextArea="119, 126, 136, 18" CvTextArgument="Search Google Maps" CvType="Text" DesignTimeRectangle="120, 122, 262, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='z1Srse fontBodyMedium' aaname='Search Google Maps' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Search Google Maps' /&gt;" Guid="62653f4e-53ea-4fa5-a113-48e7cdae7956" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="09e4beceb603956263842191e9b3f607.jpg" xmlns="">0_LvCB2dH60awavnetyhALw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

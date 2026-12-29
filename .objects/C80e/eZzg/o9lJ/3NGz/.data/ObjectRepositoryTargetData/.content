@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-bAWJgXljEiPxuelo8bipQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="292, 508, 80, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Upload files' tag='SPAN' /&gt;" Guid="f2a7637f-a963-4fcc-945b-04b935a4374a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="24235f9092d5b19b3dc1723dec6e2efb.jpg" xmlns="">0GEEmKpdZ0USADs0ksLYngA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

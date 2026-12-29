@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Extra High",
+  "Type": "Element",
+  "Id": "viiOIK_GiE-kvFbKf6Ywsw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/viiOIK_GiE-kvFbKf6Ywsw",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg",
+  "Created": "2026-12-27T16:34:16.42963Z",
+  "Updated": "2026-12-27T16:34:16.42963Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

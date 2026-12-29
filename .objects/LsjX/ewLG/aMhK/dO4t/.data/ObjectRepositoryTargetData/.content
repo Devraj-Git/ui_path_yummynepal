@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aAZs5B0xCkmUrjx-lzAvSw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/maps/search/Rail+Station+Cafe+%26+Restaurant/@27.6733291,85.3344963,21401m/data=!3m2!1e3!4b1" DesignTimeRectangle="8, 95, 0, 0" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aria-label='*{0}*' tag='A' /&gt;&quot;, RestaurantName)]" Guid="273196c2-c0e2-4889-bdec-4248afe3f42a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rail Station Cafe &amp;amp; Restaurant - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="RestaurantName" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

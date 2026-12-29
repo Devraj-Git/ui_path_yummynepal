@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E4ca88NWQ0uogWFTg9dfPw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="1313, 466, 15, 15" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;ms-app&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;ms-prompt-renderer&amp;gt;ms-chunk-editor&amp;gt;ms-right-side-panel&amp;gt;div&amp;gt;div&amp;gt;ms-run-settings&amp;gt;div&amp;gt;div&amp;gt;ms-prompt-run-settings-switcher&amp;gt;ms-prompt-run-settings&amp;gt;div&amp;gt;ms-run-settings-slide-toggle&amp;gt;div&amp;gt;div&amp;gt;mat-slide-toggle&amp;gt;div&amp;gt;button&amp;gt;span&amp;gt;span&amp;gt;span' idx='3' tag='SPAN' /&gt;" Guid="6387fd64-6bbc-4193-8b61-4936b825e430" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="560584d5188f813027913fb874c3da26.jpg" xmlns="">0UMlp9doEKk-zHXxh7s1PuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

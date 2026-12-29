@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PelOi6FAFEuL56BfP_X79g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/6b30ecee-7bd0-83ec-b786-1fbd9f51e187" DesignTimeRectangle="152, 41, 35, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Loading' cls='msctls_progress32' /&gt;&lt;wnd ctrlid='1001' title='Address: D:\ui_path_temp_photo\Weavers Inn' /&gt;&lt;ctrl name='Address: D:\ui_path_temp_photo\Weavers Inn' role='tool bar' /&gt;&lt;ctrl name='All locations' role='split button' /&gt;" Guid="1643a1e9-84d0-4fde-9d4f-ef0f2ade8225" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8c0d905cfa4c573746fc20e3d87a8ccb.jpg" xmlns="">0yV9Wxx43I0-I6kJssLYcVQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

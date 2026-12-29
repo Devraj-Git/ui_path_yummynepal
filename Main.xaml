@@ -1,0 +1,1035 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Shared.Telemetry</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>OpenCvSharp</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.AsyncEnumerable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>OpenCvSharp</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldCollapseAll">False</x:Boolean>
+      <x:Boolean x:Key="ShouldExpandAll">False</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="868,9956" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Int32" Default="[0]" Name="totalCount" />
+      <Variable x:TypeArguments="x:String" Name="GetLength" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="864,9933" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+      <ui:InterruptibleWhile.Body>
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="862,9811" sap2010:WorkflowViewState.IdRef="Sequence_19">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="yummynepal" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="828,9751" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V2" WindowResize="Maximize">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="826,9556" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Default="[&quot;D:\ui_path_temp_photo\&quot;+RestaurantName]" Name="RootImageFolder" />
+                    <Variable x:TypeArguments="x:String" Name="RestaurantName" />
+                    <Variable x:TypeArguments="x:String" Name="JsonOutput" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="3" DisplayName="Click 'Label'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="792,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="8eRHNckuj0a2lb23OUA-qg" DesignTimeRectangle="893, 196, 104, 30" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Needs review' aria-role='tab' tag='BUTTON' /&gt;" Guid="882a1da4-fd38-4e66-ae98-57f3c258b720" InformativeScreenshot="5313fa18f18cef8cc2a7b96c95b341bd.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/cuPfX1pO70qUlaVFFFEbMA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NGetText DisplayName="Get Text 'Weavers Inn'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="792,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" TextString="[RestaurantName]" Version="V5">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="TtsEUzczpkK3TLCfJE-tjQ" DesignTimeRectangle="269, 259, 407, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;div&amp;gt;div&amp;gt;p' tag='P' /&gt;" Guid="446b586b-f27c-41c5-a0dc-9a7f1e057905" InformativeScreenshot="0a395efe1166854d07aed63010961e7c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/87VXeL-900q8poXwaXy0wg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NGetText.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetText>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Edit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="792,194" sap2010:WorkflowViewState.IdRef="NClick_56" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="Q2u2hqCfkku65jbIxseKzQ" DesignTimeRectangle="552, 356, 44, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Edit' tag='A' /&gt;" Guid="7a6b66f6-1383-401e-bb50-81f9a77a0b50" InformativeScreenshot="3c37449d95b3b9ea553393713bbad296.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/4xWnJPXAnESNL9kZ0LsaeA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Menu &amp; options'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="792,194" sap2010:WorkflowViewState.IdRef="NClick_57" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="XOkhsLCM7UmYZecB2QAAdw" DesignTimeRectangle="261, 168, 129, 38" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Menu &amp;amp; options' aria-role='tab' tag='BUTTON' /&gt;" Guid="5aa63d50-33c1-49cc-b973-6f238f7c6057" InformativeScreenshot="b2e4d741e28e589060af1a14671d7876.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_ptUUNvz1EeUDMtai6OUOA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Assign sap:VirtualizedContainerService.HintSize="792,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[RootImageFolder]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">["D:\ui_path_temp_photo\"+RestaurantName]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="792,8596" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <TryCatch.Try>
+                      <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="790,7838" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If Condition="[System.IO.Directory.Exists(RootImageFolder) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="756,4363" sap2010:WorkflowViewState.IdRef="If_1">
+                          <If.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="754,25" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </If.Then>
+                          <If.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="754,4167" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Map Chrome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="720,4107" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V2" WindowResize="Maximize">
+                                <uix:NApplicationCard.Body>
+                                  <ActivityAction x:TypeArguments="x:Object">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="718,3912" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text Address a…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,297" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RestaurantName)]" Version="V5">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/maps/@27.7250048,85.3344256,13z" CVScreenId="616f0cc9-f531-4785-8ae3-7247e20ac215" ContentHash="zu-8KWc4OkKk3AeV-8NgFA" CvTextArea="119, 126, 136, 18" CvTextArgument="Search Google Maps" CvType="Text" DesignTimeRectangle="120, 122, 262, 24" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='ucc-1' tag='INPUT' type='' class='UGojuc fontBodyMedium EmSKud lpggsf ' aaname='Search Google Maps' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4fe71af7-eb91-4269-ad2c-74034bc7dd1a" InformativeScreenshot="09e4beceb603956263842191e9b3f607.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/1R6iR2h5tkuTMWQp38IatQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Maps' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="616f0cc9-f531-4785-8ae3-7247e20ac215" CvTextArea="119, 126, 136, 18" CvTextArgument="Search Google Maps" CvType="Text" DesignTimeRectangle="120, 122, 262, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='z1Srse fontBodyMedium' aaname='Search Google Maps' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Search Google Maps' /&gt;" Guid="62653f4e-53ea-4fa5-a113-48e7cdae7956" SearchSteps="FuzzySelector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NTypeInto.Target>
+                                        <uix:NTypeInto.VerifyOptions>
+                                          <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          </uix:VerifyExecutionTypeIntoOptions>
+                                        </uix:NTypeInto.VerifyOptions>
+                                      </uix:NTypeInto>
+                                      <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="684,1003" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                                        <TryCatch.Try>
+                                          <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,296" sap2010:WorkflowViewState.IdRef="Sequence_28">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Menu'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="aj50HW6oHUGOBa81zzHMaQ" DesignTimeRectangle="619, 239, 96, 48" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Menu' aria-role='tab' tag='BUTTON' /&gt;" Guid="bcd72664-c8ff-438d-84c4-68988040eece" InformativeScreenshot="05590919a87fbe083ed2b1ef3967430c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/a3BrKFUPOUuhnPUy9Uy0OQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Relax Cafe - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                              </uix:NClick.Target>
+                                            </uix:NClick>
+                                          </Sequence>
+                                        </TryCatch.Try>
+                                        <TryCatch.Catches>
+                                          <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                                            <ActivityAction x:TypeArguments="s:Exception">
+                                              <ActivityAction.Argument>
+                                                <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                              </ActivityAction.Argument>
+                                              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="450,541" sap2010:WorkflowViewState.IdRef="Sequence_29">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Relax Cafe · Visited li…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_44" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                                  <uix:NClick.Target>
+                                                    <uix:TargetAnchorable BrowserURL="google.com/maps/search/Rail+Station+Cafe+%26+Restaurant/@27.6733291,85.3344963,21401m/data=!3m2!1e3!4b1" ContentHash="aAZs5B0xCkmUrjx-lzAvSw" DesignTimeRectangle="8, 95, 0, 0" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aria-label='*{0}*' tag='A' /&gt;&quot;, RestaurantName)]" Guid="273196c2-c0e2-4889-bdec-4248afe3f42a" Reference="uSP627keFEKD5Z4-_pU8EQ/dO4tDfGD-0KzUQnm8hCSqQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rail Station Cafe &amp;amp; Restaurant - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                  </uix:NClick.Target>
+                                                </uix:NClick>
+                                                <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Menu'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_43" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                                  <uix:NClick.Target>
+                                                    <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="aj50HW6oHUGOBa81zzHMaQ" DesignTimeRectangle="619, 239, 96, 48" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Menu' aria-role='tab' tag='BUTTON' /&gt;" Guid="bcd72664-c8ff-438d-84c4-68988040eece" InformativeScreenshot="05590919a87fbe083ed2b1ef3967430c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/a3BrKFUPOUuhnPUy9Uy0OQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Relax Cafe - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                  </uix:NClick.Target>
+                                                </uix:NClick>
+                                              </Sequence>
+                                            </ActivityAction>
+                                          </Catch>
+                                        </TryCatch.Catches>
+                                        <TryCatch.Finally>
+                                          <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_30">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </TryCatch.Finally>
+                                      </TryCatch>
+                                      <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="aria-label" DisplayName="Get Attribute 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,247" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[GetLength]" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                        <uix:NGetAttributeGeneric.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="T1bfSf4USkyj4DMVp7IDlw" DesignTimeRectangle="112, 410, 112, 112" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Photo * of *' tag='BUTTON' /&gt;" Guid="e964b5b1-adf6-4d41-9533-98dd11a3c4c1" InformativeScreenshot="04316d4545ae47fa9049736528b5594d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/HPhDzALV5ECHAUiBBKdvVg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NGetAttributeGeneric.Target>
+                                      </uix:NGetAttributeGeneric>
+                                      <Assign DisplayName="Total images of menus" sap:VirtualizedContainerService.HintSize="684,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                        <Assign.To>
+                                          <OutArgument x:TypeArguments="x:Int32">[totalCount]</OutArgument>
+                                        </Assign.To>
+                                        <Assign.Value>
+                                          <InArgument x:TypeArguments="x:Int32">[CInt(GetLength.Split(" "c).Last)]</InArgument>
+                                        </Assign.Value>
+                                      </Assign>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'IMG'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,245" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667051,85.3224484,17z/data=!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="nij3nirjE0WlYKfFUGZzWQ" DesignTimeRectangle="112, 410, 112, 112" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='DaSXdd' tag='IMG' /&gt;" Guid="8e3e4af9-0ea9-4a94-b448-1724d9b409f8" InformativeScreenshot="9e2cbd3979540ed130e660b5ac01148c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/8cPcUBFiVESyA9nrjdySfA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Label'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,245" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667051,85.3224484,17z/data=!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" CVScreenId="bc8ef09c-dbb2-4472-a5ae-d028e485ce9f" ContentHash="qjwMTpiQFkK82DoCnD9WLQ" CvElementArea="506, 402, 18, 20" CvType="ArrowButton" DesignTimeRectangle="504, 400, 24, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='' tag='SPAN' /&gt;" Guid="78b745b9-4b8d-4ed1-aeb2-de1c5d57c228" InformativeScreenshot="e32b400c0ccb50330668ab6dde75672a.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Zt0GqSZsAEqaTpd2KSVMSQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <ui:RepeatNumberOfTimesX DisplayName="Repeat Number of Times" sap:VirtualizedContainerService.HintSize="684,1640" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_1" NumberOfTimes="[Math.Max(1, Math.Min(13, totalCount - 1))]" StartAt="1">
+                                        <ui:RepeatNumberOfTimesX.Body>
+                                          <ActivityAction x:TypeArguments="x:Int32">
+                                            <ActivityAction.Argument>
+                                              <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentItem" />
+                                            </ActivityAction.Argument>
+                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="650,1450" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                              <Sequence.Variables>
+                                                <Variable x:TypeArguments="ui:Image" Name="fullScreenshot" />
+                                                <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentItem" />
+                                              </Sequence.Variables>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NTakeScreenshot DelayBefore="1" DisplayName="Take Screenshot" FileName="[&quot;D:\ui_path_temp_photo\image_&quot; + Now.ToString(&quot;yyyyMMdd_HHmmss_fff&quot;) + &quot;.png&quot;]" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,348" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_2" OutImage="[fullScreenshot]" SaveScreenshotTo="Image" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                                <uix:NTakeScreenshot.Target>
+                                                  <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="9TcZVY5DP0WNzU6jU5FB6w" DesignTimeRectangle="8, 95, 1366, 633" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='CANVAS' /&gt;" Guid="04c15d04-c297-4eef-b113-25c4cd5fa258" InformativeScreenshot="bce79ea538ce972f6609533babdc218d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ewOXtPbqok6pvWb91jBH6Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NTakeScreenshot.Target>
+                                              </uix:NTakeScreenshot>
+                                              <ui:InvokeCode ContinueOnError="{x:Null}" Code="Dim userNuget As String = System.IO.Path.Combine(&#xA;    Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),&#xA;    &quot;.nuget\packages&quot;&#xA;)&#xA;&#xA;If System.IO.Directory.Exists(userNuget) Then&#xA;    ' Find win-x64 OpenCvSharpExtern.dll specifically (avoiding win-x86)&#xA;    Dim dllFiles = System.IO.Directory.GetFiles(userNuget, &quot;OpenCvSharpExtern.dll&quot;, System.IO.SearchOption.AllDirectories) _&#xA;        .Where(Function(f) f.ToLower().Contains(&quot;win-x64&quot;)).ToArray()&#xA;&#xA;    If dllFiles.Length &gt; 0 Then&#xA;        Dim nativeDir As String = System.IO.Path.GetDirectoryName(dllFiles(0))&#xA;        Dim currentPath As String = Environment.GetEnvironmentVariable(&quot;PATH&quot;)&#xA;        If Not currentPath.Contains(nativeDir) Then&#xA;            Environment.SetEnvironmentVariable(&quot;PATH&quot;, nativeDir &amp; &quot;;&quot; &amp; currentPath)&#xA;        End If&#xA;    Else&#xA;        Throw New System.IO.FileNotFoundException(&quot;win-x64 OpenCvSharpExtern.dll not found in .nuget\packages. Install OpenCvSharp4.runtime.win in Manage Packages.&quot;)&#xA;    End If&#xA;End If&#xA;" DisplayName="Set the DLL Path in a Separate Invoke Code Before Your OpenCV CodeInvoke Code" sap:VirtualizedContainerService.HintSize="616,403" sap2010:WorkflowViewState.IdRef="InvokeCode_3">
+                                                <ui:InvokeCode.Arguments>
+                                                  <scg:Dictionary x:TypeArguments="x:String, Argument" />
+                                                </ui:InvokeCode.Arguments>
+                                              </ui:InvokeCode>
+                                              <ui:InvokeCode ContinueOnError="{x:Null}" Code="&#xA;' ============================================&#xA;' AUTOMATICALLY REMOVE BLACK LEFT/RIGHT MARGINS&#xA;' If cropping fails, save the original image.&#xA;' Keep full image height.&#xA;' ============================================&#xA;&#xA;Dim folder As String = System.IO.Path.GetDirectoryName(outputPath)&#xA;Dim tempPath As String =&#xA;    System.IO.Path.Combine(folder, &quot;menu_input.png&quot;)&#xA;&#xA;Try&#xA;&#xA;    If imagePath Is Nothing Then&#xA;        Throw New Exception(&quot;Screenshot image is empty.&quot;)&#xA;    End If&#xA;&#xA;    If String.IsNullOrWhiteSpace(outputPath) Then&#xA;        Throw New Exception(&quot;Output path is empty.&quot;)&#xA;    End If&#xA;&#xA;    System.IO.Directory.CreateDirectory(folder)&#xA;&#xA;&#xA;    ' Save original screenshot temporarily&#xA;    imagePath.SaveFile(tempPath)&#xA;&#xA;    Using src As OpenCvSharp.Mat =&#xA;        OpenCvSharp.Cv2.ImRead(tempPath, OpenCvSharp.ImreadModes.Color)&#xA;&#xA;        If src.Empty() Then&#xA;            Throw New Exception(&quot;Cannot read screenshot.&quot;)&#xA;        End If&#xA;&#xA;        Using gray As New OpenCvSharp.Mat()&#xA;&#xA;            OpenCvSharp.Cv2.CvtColor(&#xA;                src,&#xA;                gray,&#xA;                OpenCvSharp.ColorConversionCodes.BGR2GRAY&#xA;            )&#xA;&#xA;            Dim leftX As Integer = -1&#xA;            Dim rightX As Integer = -1&#xA;&#xA;            ' Detect columns containing actual image content&#xA;            For x As Integer = 0 To src.Width - 1&#xA;&#xA;                Dim nonBlack As Integer = 0&#xA;&#xA;                For y As Integer = 0 To src.Height - 1&#xA;&#xA;                    Dim pixel As Byte = gray.At(Of Byte)(y, x)&#xA;&#xA;                    If pixel &gt; 35 Then&#xA;                        nonBlack += 1&#xA;                    End If&#xA;&#xA;                Next&#xA;&#xA;                Dim ratio As Double =&#xA;                    nonBlack / CDbl(src.Height)&#xA;&#xA;                If ratio &gt; 0.25 Then&#xA;&#xA;                    If leftX = -1 Then&#xA;                        leftX = x&#xA;                    End If&#xA;&#xA;                    rightX = x&#xA;&#xA;                End If&#xA;&#xA;            Next&#xA;&#xA;            If leftX = -1 OrElse rightX = -1 Then&#xA;                Throw New Exception(&quot;Unable to detect photo boundaries.&quot;)&#xA;            End If&#xA;&#xA;            ' Add small padding&#xA;            Dim padding As Integer = 5&#xA;&#xA;            leftX = Math.Max(0, leftX - padding)&#xA;            rightX = Math.Min(src.Width - 1, rightX + padding)&#xA;&#xA;            Dim cropWidth As Integer =&#xA;                rightX - leftX + 1&#xA;&#xA;            If cropWidth &lt; 100 Then&#xA;                Throw New Exception(&quot;Detected crop width is too small.&quot;)&#xA;            End If&#xA;&#xA;            ' Crop horizontally, retaining full height&#xA;            Dim cropRect As New OpenCvSharp.Rect(&#xA;                leftX,&#xA;                0,&#xA;                cropWidth,&#xA;                src.Height&#xA;            )&#xA;&#xA;            Using cropped As New OpenCvSharp.Mat(src, cropRect)&#xA;&#xA;                If Not OpenCvSharp.Cv2.ImWrite(outputPath, cropped) Then&#xA;                    Throw New Exception(&quot;Unable to save cropped image.&quot;)&#xA;                End If&#xA;&#xA;            End Using&#xA;&#xA;        End Using&#xA;&#xA;    End Using&#xA;&#xA;Catch ex As Exception&#xA;&#xA;    ' If anything fails, save original image&#xA;    Try&#xA;&#xA;        If imagePath IsNot Nothing AndAlso&#xA;           Not String.IsNullOrWhiteSpace(outputPath) Then&#xA;&#xA;            System.IO.Directory.CreateDirectory(&#xA;                System.IO.Path.GetDirectoryName(outputPath)&#xA;            )&#xA;&#xA;            imagePath.SaveFile(outputPath)&#xA;&#xA;        End If&#xA;&#xA;    Catch&#xA;        ' Ignore fallback errors to avoid interrupting workflow&#xA;    End Try&#xA;&#x9;&#xA;Finally&#xA;&#x9;    ' Always delete temporary input image&#xA;&#x9;    Try&#xA;&#x9;        If System.IO.File.Exists(tempPath) Then&#xA;&#x9;            System.IO.File.Delete(tempPath)&#xA;&#x9;        End If&#xA;&#x9;    Catch&#xA;&#x9;        ' Ignore cleanup errors&#xA;&#x9;    End Try&#xA;&#x9;&#x9;&#xA;End Try&#xA;&#xA;' ============================================&#xA;' END&#xA;' ============================================&#xA;" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="616,403" sap2010:WorkflowViewState.IdRef="InvokeCode_2">
+                                                <ui:InvokeCode.Arguments>
+                                                  <InArgument x:TypeArguments="ui:Image" x:Key="imagePath">[fullScreenshot]</InArgument>
+                                                  <InArgument x:TypeArguments="x:String" x:Key="outputPath">["D:\ui_path_temp_photo\" +RestaurantName+ "\cropped_" + Now.ToString("yyyyMMdd_HHmmss_fff") + ".png"]</InArgument>
+                                                </ui:InvokeCode.Arguments>
+                                              </ui:InvokeCode>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'DIV(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,236" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="lSbf3StG5kKeN2ggGxT7vQ" DesignTimeRectangle="701, 640, 40, 40" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="3b46ec39-30d5-458c-86f2-3ce02c156dd2" InformativeScreenshot="b96bcfd09c8a1dfbba3445003140c3d7.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/WvzbxHCxCUuHXiu19t-3DQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </ui:RepeatNumberOfTimesX.Body>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:RepeatNumberOfTimesX>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </uix:NApplicationCard.Body>
+                                <uix:NApplicationCard.OCREngine>
+                                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                    <ActivityFunc.Argument>
+                                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                    </ActivityFunc.Argument>
+                                  </ActivityFunc>
+                                </uix:NApplicationCard.OCREngine>
+                                <uix:NApplicationCard.TargetApp>
+                                  <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="YftbThAk_UOwJIoX4o8R_w" IconBase64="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" InformativeScreenshot="2e0df1610ad8277a4eb4c1e00390003f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/aMhKUUxGn0mqQ2knu4tzDQ" Selector="&lt;html app='chrome.exe' title='New tab' /&gt;" Url="https://maps.google.com/" Version="V3">
+                                    <uix:TargetApp.SapInfo>
+                                      <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                                    </uix:TargetApp.SapInfo>
+                                  </uix:TargetApp>
+                                </uix:NApplicationCard.TargetApp>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NApplicationCard>
+                            </Sequence>
+                          </If.Else>
+                        </If>
+                        <If Condition="[System.IO.Directory.Exists(RootImageFolder &amp; &quot;_generated&quot;) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder &amp; &quot;_generated&quot;).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="756,304" sap2010:WorkflowViewState.IdRef="If_2">
+                          <If.Then>
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_37">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </If.Then>
+                          <If.Else>
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_38">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Google Flow" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" ScopeGuid="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V2" WindowResize="Maximize">
+                                <uix:NApplicationCard.Body>
+                                  <ActivityAction x:TypeArguments="x:Object">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,4869" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                      <Sequence.Variables>
+                                        <Variable x:TypeArguments="upr:ILocalResource" Name="downloadedFile" />
+                                      </Sequence.Variables>
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll 'addNew project'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,366" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NMouseScroll.SearchedElement>
+                                          <uix:SearchedElement>
+                                            <uix:SearchedElement.InUiElement>
+                                              <InArgument x:TypeArguments="ui:UiElement" />
+                                            </uix:SearchedElement.InUiElement>
+                                            <uix:SearchedElement.OutUiElement>
+                                              <OutArgument x:TypeArguments="ui:UiElement" />
+                                            </uix:SearchedElement.OutUiElement>
+                                            <uix:SearchedElement.Target>
+                                              <uix:TargetAnchorable BrowserURL="flow.google.com" ContentHash="ClqGQiGVuUWB-ll4BiRtKQ" DesignTimeRectangle="58, 354, 411, 231" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='projects-grid-new-project-button' tag='BUTTON' type='button' /&gt;" Guid="56b4afc8-b1e7-4d1d-927e-a4868d3916a8" InformativeScreenshot="72f29fca3ffdce1b2f2f6f2cfffd95cc.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_It1rhJU1UOY-EFkk9pxYg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - AI Creative Studio for Video, Images &amp;amp; Custom Tools' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                            </uix:SearchedElement.Target>
+                                            <uix:SearchedElement.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:SearchedElement.Timeout>
+                                          </uix:SearchedElement>
+                                        </uix:NMouseScroll.SearchedElement>
+                                      </uix:NMouseScroll>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'addNew project'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com" ContentHash="ClqGQiGVuUWB-ll4BiRtKQ" DesignTimeRectangle="58, 354, 411, 231" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='projects-grid-new-project-button' tag='BUTTON' type='button' /&gt;" Guid="56b4afc8-b1e7-4d1d-927e-a4868d3916a8" InformativeScreenshot="72f29fca3ffdce1b2f2f6f2cfffd95cc.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_It1rhJU1UOY-EFkk9pxYg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - AI Creative Studio for Video, Images &amp;amp; Custom Tools' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="5" DisplayName="Click 'add'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/0a2fe4cb-d6ad-47a3-9e3e-484d2b1c4100" ContentHash="qh925G6bCkOaCfkzwJhZuw" DesignTimeRectangle="1104, 121, 24, 24" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='add' tag='MAT-ICON' /&gt;" Guid="7c16b4b5-dffa-44e0-9f27-11e7c733905e" InformativeScreenshot="88ed667ea8eeb697eb0d4f4b3e4135f4.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/miUMz6yj0kmn75pvSjljdQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 16:00' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'add'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/d3b4fec7-ec45-4453-8aa2-f5652aa83f23" ContentHash="CAjMZLPCTEykbcUJ25_R2w" DesignTimeRectangle="1104, 161, 176, 40" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='FLOW-MENU-ITEM' /&gt;" Guid="edaf27c3-0464-4184-8f3f-032d9ef4a33c" InformativeScreenshot="4ed799b671da1ebb3c89c55fc13b48c5.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/mAxNeXGY80WQjfdQbF3-WA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 16:11' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Address Dui_path_tem…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,297" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="HardwareEvents" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RootImageFolder)]" Version="V5">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/5236684b-4e7c-426c-818c-e9e7d8d5e81f" ContentHash="-V-o1XqpiUWvyOj-PK812g" DesignTimeRectangle="152, 41, 35, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Loading' cls='msctls_progress32' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' title='Address: D:\ui_path_temp_photo' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Address: D:\ui_path_temp_photo' role='tool bar' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='All locations' role='split button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="439c1439-a9f0-4dcc-8c1b-0524233c783e" InformativeScreenshot="ff935bc233b50a130b40557a1067aa63.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_QaO1U-RJEux9TYL01T16A" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NTypeInto.Target>
+                                        <uix:NTypeInto.VerifyOptions>
+                                          <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          </uix:VerifyExecutionTypeIntoOptions>
+                                        </uix:NTypeInto.VerifyOptions>
+                                      </uix:NTypeInto>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'cropped_20261227_154834…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/62bee592-5590-43ec-b45d-d98f9949cb4f" ContentHash="Stp08UGjAEmFlDTTUbZfMw" DesignTimeRectangle="182, 123, 105, 146" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Items View' cls='DirectUIHWND' /&gt;&lt;ctrl name='Items View' role='list' /&gt;&lt;ctrl automationid='0' /&gt;" Guid="aa865080-597f-4539-a5da-005f7ca7f7a5" InformativeScreenshot="d60af94e2b55fad7ce619280bb45b66c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ksNUAWvxdka2aPcTvgoQdA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'DirectUIHWND'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,380" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)]" Version="V5">
+                                        <uix:NKeyboardShortcuts.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/62bee592-5590-43ec-b45d-d98f9949cb4f" ContentHash="lRJ4XMm8vkiT9srusyODXQ" DesignTimeRectangle="168, 117, 488, 304" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Items View' cls='DirectUIHWND' /&gt;" Guid="d6006732-de47-4a4f-9235-0faac9b2690e" InformativeScreenshot="2809ab8c68d4d38e8dbf4142eeeb323e.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/oMZlZbjSgEGck8b2Jzu2sQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NKeyboardShortcuts.Target>
+                                      </uix:NKeyboardShortcuts>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="60" DisplayName="Click '&amp;Open'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/62bee592-5590-43ec-b45d-d98f9949cb4f" ContentHash="qlOKsKNm7kuATbsaEwuAZQ" DesignTimeRectangle="451, 459, 88, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" Guid="2ce8f4e5-0e62-4d63-a389-e6eebb6c195d" InformativeScreenshot="4d3a891691c7eb82d22461087b8c46a0.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/hlqZ9SM2FUykK6FjL293Pg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'Todaycropped_20261227_1…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,380" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)]" Version="V5">
+                                        <uix:NKeyboardShortcuts.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/ad9ec1f3-7104-435c-b8e8-0e489323a4c6" DesignTimeRectangle="256, 171, 726, 1600" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='virtual-scroll-container' parentid='main-content' tag='DIV' /&gt;" Guid="d8cb04ab-f2fb-4269-a6f5-2723ff6a985d" InformativeScreenshot="7a89c53c68f8d1bb8cbafbb9c117697a.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 18:31' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NKeyboardShortcuts.Target>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NKeyboardShortcuts>
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="15" DisplayName="Type Into 'DIV'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,297" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Text="Use Nano Banana 2.1 to analyze all available uploaded restaurant menu images and generate exactly ONE high-resolution, portrait-oriented, OCR-ready menu image. Automatically process all accessible references without asking questions or requesting confirmation; if images exceed the reference or processing limit, use as many as possible and ignore the rest. Extract every readable category, food item, and price exactly as printed, preserving original spelling, capitalization, numbers, currency, and multiple prices. Never invent, translate, rename, duplicate, or guess missing information. Group items under their correct categories, display each item and its corresponding price on the same horizontal line, and right-align prices. Use a single-column, top-to-bottom layout with a plain white background, large dark text, clear category headings, and consistent spacing. Avoid photographs, icons, decorations, and unnecessary graphics. Prioritize OCR accuracy and data preservation over visual beauty. Always return exactly ONE complete image without explanations, summaries, or questions." Version="V5">
+                                        <uix:NTypeInto.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/ad9ec1f3-7104-435c-b8e8-0e489323a4c6" DesignTimeRectangle="1037, 623, 304, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='textbox' tag='DIV' /&gt;" Guid="6d7aa9b0-e751-4da3-b171-b62066373eb6" InformativeScreenshot="bb4c64333564b0d950bdf6cb38839909.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 18:31' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NTypeInto.Target>
+                                        <uix:NTypeInto.VerifyOptions>
+                                          <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <InArgument x:TypeArguments="x:Boolean" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                              <InArgument x:TypeArguments="x:Double" />
+                                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          </uix:VerifyExecutionTypeIntoOptions>
+                                        </uix:NTypeInto.VerifyOptions>
+                                      </uix:NTypeInto>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="15" DisplayName="Click 'arrow_forward'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_13" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/ad9ec1f3-7104-435c-b8e8-0e489323a4c6" DesignTimeRectangle="1313, 667, 32, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='FLOW-GENERATE-ICON-BUTTON' /&gt;" Guid="d4e33f18-f708-4f90-bfff-d92d5d455295" InformativeScreenshot="7a3ab04f7652141eb096c55b2c004bdb.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 18:31' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NCheckState DisplayName="Check App State 'thumb_up'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Timeout="180" Version="V5">
+                                        <uix:NCheckState.IfExists>
+                                          <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_33">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </uix:NCheckState.IfExists>
+                                        <uix:NCheckState.IfNotExists>
+                                          <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_34">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </uix:NCheckState.IfNotExists>
+                                        <uix:NCheckState.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/17b37bec-369b-447a-91d7-3c2eccd4d220" ContentHash="290sm1J8TEucXKcE9lUdYQ" DesignTimeRectangle="1034, 544, 32, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' /&gt;" Guid="7c2e392d-59d8-4ea6-b162-69c5c5554c61" InformativeScreenshot="d7b104b779e744dd83b84d7d1d7ca106.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Z0gnIW1AtE2eQls5tKub1g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 28 - 21:14' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NCheckState.Target>
+                                      </uix:NCheckState>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="2" DisplayName="Click to download" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_17" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/1ef79bdb-832c-4f91-995c-adb0c9bb524a" ContentHash="2t8X48YQMU2LwdNaHDNsrw" DesignTimeRectangle="1034, 232, 144, 256" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='image-thumbnail' parentid='main-content' tag='IMG' /&gt;" Guid="a969a2ee-e090-447c-9b85-05446db572b3" InformativeScreenshot="95ec60add28d599bc67212bd1d83be07.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/QYgvTRnl1Uasu7F3KMBOog" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 19:08' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'download'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_15" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="flow.google.com/project/b4869832-9add-4353-aab2-d3c9dd564b9b/edit/d4a9970a-1f17-4d0a-8057-b1eed2e99769" ContentHash="V_3KCcd0Ok-l9mqt3sfTLw" DesignTimeRectangle="1125, 124, 18, 18" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='download' tag='MAT-ICON' /&gt;" Guid="4fb3ef5f-6fe3-4403-b88e-ccebf41cd90b" InformativeScreenshot="c84406aba6a0e4301e1196a60eb9815c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/VPGoiYcFsk2sAHk5nYJnMw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 18:36' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <ui:GetLastDownloadedFile File="{x:Null}" IgnoreFiles="{x:Null}" Timeout="{x:Null}" DisplayName="Wait for Download" DownloadFolder="[System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), &quot;Downloads&quot;)]" FileResource="[downloadedFile]" sap:VirtualizedContainerService.HintSize="652,427" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_1">
+                                        <ui:GetLastDownloadedFile.Body>
+                                          <ActivityAction>
+                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,296" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="2" DisplayName="Click '2K Upscaled'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_16" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="131dbd94-ac77-4dc9-96f7-948e9d83c9a9" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="flow.google.com/project/dfa90b57-eaf4-44dc-92df-434dac0d64c5/edit/e5782150-434d-4b4c-b857-fd9c3b028005" ContentHash="lkf5pHUdqkS-Dv0J_aEB6w" DesignTimeRectangle="1141, 218, 128, 36" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='2K Upscaled ' aria-role='menuitem' tag='BUTTON' /&gt;" Guid="fc854c85-cae1-4fe1-98fc-0b1024246e1b" InformativeScreenshot="0BYch9BKbW0W1ysk802ZtdQ" Reference="uSP627keFEKD5Z4-_pU8EQ/90wwZ8H-QU6nYVuaE-hDGg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 19:52' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </ui:GetLastDownloadedFile.Body>
+                                      </ui:GetLastDownloadedFile>
+                                      <ui:CreateDirectory ContinueOnError="{x:Null}" Output="{x:Null}" DisplayName="Create Folder" sap:VirtualizedContainerService.HintSize="652,123" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[RootImageFolder + &quot;_generated&quot;]" />
+                                      <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[Path.Combine(RootImageFolder + &quot;_generated&quot;, &quot;flow.jpg&quot;)]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="452,184" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[Directory.GetFiles(&quot;C:\Users\DELL\Downloads&quot;).Where(Function(f) Not f.EndsWith(&quot;.tmp&quot;) AndAlso Not f.EndsWith(&quot;.crdownload&quot;) AndAlso Not f.EndsWith(&quot;.ini&quot;)).OrderByDescending(Function(f) New FileInfo(f).LastWriteTime).First()]" />
+                                    </Sequence>
+                                  </ActivityAction>
+                                </uix:NApplicationCard.Body>
+                                <uix:NApplicationCard.OCREngine>
+                                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                    <ActivityFunc.Argument>
+                                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                    </ActivityFunc.Argument>
+                                  </ActivityFunc>
+                                </uix:NApplicationCard.OCREngine>
+                                <uix:NApplicationCard.TargetApp>
+                                  <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="IqTiARRSn0uhbFnYMebPAg" IconBase64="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" InformativeScreenshot="3ad4ef475a56e74208b844f3cf3d2b3d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/GXvQD9YsCUSTyqDfwtoSqg" Selector="&lt;html app='chrome.exe' title='Google Flow - AI Creative Studio for Video, Images &amp;amp; Custom Tools' /&gt;" Url="https://flow.google.com/" Version="V3">
+                                    <uix:TargetApp.SapInfo>
+                                      <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                                    </uix:TargetApp.SapInfo>
+                                  </uix:TargetApp>
+                                </uix:NApplicationCard.TargetApp>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </uix:NApplicationCard>
+                            </Sequence>
+                          </If.Else>
+                        </If>
+                        <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="756,3111" sap2010:WorkflowViewState.IdRef="RetryScope_1">
+                          <ui:RetryScope.ActivityBody>
+                            <ActivityAction>
+                              <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="720,2913" sap2010:WorkflowViewState.IdRef="Sequence_47">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'DIV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,194" sap2010:WorkflowViewState.IdRef="NClick_58" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/684" ContentHash="d7lgdq7wrECn4td2EMKbFg" DesignTimeRectangle="24, 111, 1334, 601" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="26f5c6ee-5798-41a5-8119-3bf1e930c3de" InformativeScreenshot="7ef4174d30825bb0c37ba0acaeb50579.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/NMo-3m_JukCQq7k-UX70YQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="686,382" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+                                  <TryCatch.Try>
+                                    <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.IfOpenedByAppBrowser]" DisplayName="Chrome Ai_Studio" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" ScopeGuid="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V2">
+                                        <uix:NApplicationCard.Body>
+                                          <ActivityAction x:TypeArguments="x:Object">
+                                            <ActivityAction.Argument>
+                                              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                            </ActivityAction.Argument>
+                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,4027" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="5" DisplayName="click structured output button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_24" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="E4ca88NWQ0uogWFTg9dfPw" DesignTimeRectangle="1313, 466, 15, 15" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;ms-app&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;ms-prompt-renderer&amp;gt;ms-chunk-editor&amp;gt;ms-right-side-panel&amp;gt;div&amp;gt;div&amp;gt;ms-run-settings&amp;gt;div&amp;gt;div&amp;gt;ms-prompt-run-settings-switcher&amp;gt;ms-prompt-run-settings&amp;gt;div&amp;gt;ms-run-settings-slide-toggle&amp;gt;div&amp;gt;div&amp;gt;mat-slide-toggle&amp;gt;div&amp;gt;button&amp;gt;span&amp;gt;span&amp;gt;span' idx='3' tag='SPAN' /&gt;" Guid="6387fd64-6bbc-4193-8b61-4936b825e430" InformativeScreenshot="0UMlp9doEKk-zHXxh7s1PuQ" Reference="uSP627keFEKD5Z4-_pU8EQ/kKOc7k0ETk6XsTElMrjIPA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click to code editor" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_45" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="v_mRkbsTz0ioahum56Uhpg" DesignTimeRectangle="341, 259, 118, 32" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='tab' tag='BUTTON' /&gt;" Guid="b42cae2e-3f41-4a7a-80cd-d18bd9f20882" InformativeScreenshot="e719cf618309d5adaddfee9f8c305097.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ZVeIK7Km9EiBgDcV5QCkPg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'TEXTAREA(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_54" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="2RKR_H6PHEKSRR1VbNAE5w" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="5f513211-a1b6-4f76-bbcd-e6492401be82" InformativeScreenshot="13c50f09ae184a0870b190eaa3c9e584.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/XFWJXQKD6k2Oyro4IVImYA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_2" Text="&#xA;{&#xA;  &quot;type&quot;: &quot;object&quot;,&#xA;  &quot;properties&quot;: {&#xA;    &quot;categories&quot;: {&#xA;      &quot;type&quot;: &quot;array&quot;,&#xA;      &quot;description&quot;: &quot;Menu sections or categories&quot;,&#xA;      &quot;items&quot;: {&#xA;        &quot;type&quot;: &quot;object&quot;,&#xA;        &quot;properties&quot;: {&#xA;          &quot;name&quot;: {&#xA;            &quot;type&quot;: &quot;string&quot;,&#xA;            &quot;description&quot;: &quot;Section or category name&quot;&#xA;          },&#xA;          &quot;items&quot;: {&#xA;            &quot;type&quot;: &quot;array&quot;,&#xA;            &quot;items&quot;: {&#xA;              &quot;type&quot;: &quot;object&quot;,&#xA;              &quot;properties&quot;: {&#xA;                &quot;name&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dish or item name&quot;&#xA;                },&#xA;                &quot;description&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Item description, or empty string if none is listed&quot;&#xA;                },&#xA;                &quot;price&quot;: {&#xA;                  &quot;type&quot;: &quot;number&quot;,&#xA;                  &quot;description&quot;: &quot;Base or default price of the item&quot;&#xA;                },&#xA;                &quot;type&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dietary or item type (e.g., veg, non-veg, none). Default to 'none' if unspecified.&quot;&#xA;                },&#xA;                &quot;image&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Always return an empty string ''&quot;&#xA;                },&#xA;                &quot;available&quot;: {&#xA;                  &quot;type&quot;: &quot;boolean&quot;,&#xA;                  &quot;description&quot;: &quot;Always true unless explicitly marked unavailable/sold out&quot;&#xA;                },&#xA;                &quot;options&quot;: {&#xA;                  &quot;type&quot;: &quot;array&quot;,&#xA;                  &quot;description&quot;: &quot;Size, portion, or add-on groups. Return an empty array [] if the item has only a single price.&quot;,&#xA;                  &quot;items&quot;: {&#xA;                    &quot;type&quot;: &quot;object&quot;,&#xA;                    &quot;properties&quot;: {&#xA;                      &quot;name&quot;: {&#xA;                        &quot;type&quot;: &quot;string&quot;,&#xA;                        &quot;description&quot;: &quot;Option group name, e.g., Portion or Size&quot;&#xA;                      },&#xA;                      &quot;required&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;multiple&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;choices&quot;: {&#xA;                        &quot;type&quot;: &quot;array&quot;,&#xA;                        &quot;items&quot;: {&#xA;                          &quot;type&quot;: &quot;object&quot;,&#xA;                          &quot;properties&quot;: {&#xA;                            &quot;name&quot;: {&#xA;                              &quot;type&quot;: &quot;string&quot;,&#xA;                              &quot;description&quot;: &quot;Choice name, e.g., Half or Full&quot;&#xA;                            },&#xA;                            &quot;price&quot;: {&#xA;                              &quot;type&quot;: &quot;number&quot;&#xA;                            },&#xA;                            &quot;default&quot;: {&#xA;                              &quot;type&quot;: &quot;boolean&quot;,&#xA;                              &quot;description&quot;: &quot;True if this is the default choice&quot;&#xA;                            }&#xA;                          },&#xA;                          &quot;required&quot;: [&quot;name&quot;, &quot;price&quot;]&#xA;                        }&#xA;                      }&#xA;                    },&#xA;                    &quot;required&quot;: [&quot;name&quot;, &quot;required&quot;, &quot;multiple&quot;, &quot;choices&quot;]&#xA;                  }&#xA;                }&#xA;              },&#xA;              &quot;required&quot;: [&quot;name&quot;, &quot;description&quot;, &quot;price&quot;, &quot;type&quot;, &quot;image&quot;, &quot;available&quot;, &quot;options&quot;]&#xA;            }&#xA;          }&#xA;        },&#xA;        &quot;required&quot;: [&quot;name&quot;, &quot;items&quot;]&#xA;      }&#xA;    }&#xA;  },&#xA;  &quot;required&quot;: [&quot;categories&quot;]&#xA;}&#xA;" />
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts adding structure" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,380" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                                                <uix:NKeyboardShortcuts.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="O_ll-soDykulDMazWLeUkQ" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d45d60da-8ce1-4cd9-bd97-0cafa9e7f592" InformativeScreenshot="e3281d163d0285f49a69938a3d88ebd0.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/CV5PzO6DW02BSN94uSMDSw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NKeyboardShortcuts.Target>
+                                              </uix:NKeyboardShortcuts>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Save'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_26" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="351EUuL77kSoAto-bhjj2Q" DesignTimeRectangle="982, 617, 59, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ms-button-primary' parentid='mat-mdc-dialog-0' tag='BUTTON' /&gt;" Guid="f26d06cc-03b3-4695-8fcd-61ba27796810" InformativeScreenshot="0QXMu6YxYuk2B3b-G-urpeQ" Reference="uSP627keFEKD5Z4-_pU8EQ/eLnfq2VfmUKaYJBmcVWwDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="15" DisplayName="Click file upload 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_18" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="aIIHcvH2X0u9Sl-t_3rCSA" DesignTimeRectangle="260, 676, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='add_circle' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='add_circle' /&gt;" Guid="ed3e6d73-9de3-42f1-b3d5-22787575dbad" InformativeScreenshot="06C-6EHilnk-7w0jWVo-9ug" Reference="uSP627keFEKD5Z4-_pU8EQ/EGSjA8I-Kk63hdcfQYUmyw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target DesignTimeRectangle="253, 669, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Insert images, videos, audio, or files' tag='BUTTON' type='' class='mat-mdc-menu-trigger mat-mdc-tooltip-trigger ms-button-filter-chip ng-star-inserted' aaname='add_circle' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='add_circle' /&gt;" Guid="3a67e28e-3e6d-4a2d-92d0-60dd25ec7790" SearchSteps="FuzzySelector" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click upload file button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_19" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="-bAWJgXljEiPxuelo8bipQ" DesignTimeRectangle="292, 508, 80, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Upload files' tag='SPAN' /&gt;" Guid="f2a7637f-a963-4fcc-945b-04b935a4374a" InformativeScreenshot="0GEEmKpdZ0USADs0ksLYngA" Reference="uSP627keFEKD5Z4-_pU8EQ/3NGzsSGpfEK8DB6PkJBFHg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'All locations(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,297" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RootImageFolder+&quot;_generated&quot;)]" Version="V5">
+                                                <uix:NTypeInto.Target>
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/6b30ecee-7bd0-83ec-b786-1fbd9f51e187" ContentHash="TWeAndbTgEG4ucE549ryww" DesignTimeRectangle="152, 41, 35, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Loading' cls='msctls_progress32' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' title='Address: D:\ui_path_temp_photo\Weavers Inn' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Address: D:\ui_path_temp_photo\Weavers Inn' role='tool bar' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='All locations' role='split button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="5b95d9f4-a9cb-4842-85d5-d9ac7c52c7b4" InformativeScreenshot="8c0d905cfa4c573746fc20e3d87a8ccb.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/a3ddiUIpyEy9RYnNrg43EQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NTypeInto.Target>
+                                                <uix:NTypeInto.VerifyOptions>
+                                                  <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                      <InArgument x:TypeArguments="x:Boolean" />
+                                                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                      <InArgument x:TypeArguments="x:Double" />
+                                                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                  </uix:VerifyExecutionTypeIntoOptions>
+                                                </uix:NTypeInto.VerifyOptions>
+                                              </uix:NTypeInto>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'flow.jpg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_22" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="CT_G9KHuIEG8UeKzRNqkRA" DesignTimeRectangle="182, 123, 105, 116" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Items View' cls='DirectUIHWND' /&gt;&lt;ctrl name='Items View' role='list' /&gt;&lt;ctrl automationid='0' /&gt;" Guid="148c1e04-e72b-480a-9c5c-34eb4ee5fcfc" InformativeScreenshot="e3019b06e1ea1444e8085a726db5e0b9.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/5xqIgt5qSUORHefkZO6W9Q" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="8" DisplayName="Click '&amp;Open'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_23" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="fL285JoO7EKW-rZo85HP1A" DesignTimeRectangle="451, 459, 88, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" Guid="7ad39d25-eb14-450b-a672-28692f53ef8d" InformativeScreenshot="26cec4bb0cabc9ef9ea09201aa1abf15.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kct1B0pWwkqVOemmjlgNtw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_1" Text="Extract ALL visible and reliably identifiable restaurant menu categories, items, descriptions, prices, food types, variations, and option groups from the uploaded image. Carefully inspect the entire image to ensure no readable item is missed. Preserve original names and spelling exactly. Verify every item and price visually. Never guess, invent, duplicate, or omit information that can be reliably extracted. Exclude unreadable names and items with unreadable or zero prices. Include only printed descriptions. Represent genuine variations as option groups and calculate base prices using default choices only. Perform a final visual cross-check. Follow the provided JSON schema strictly and return ONLY the structured JSON output, without explanations, reasoning, thinking, commentary, Markdown, or code fences. Important:- If there are no menu item then add one common nepali item with price." />
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="writing Prompt" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,401" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Enter)][u(ctrl)][u(hk)]" Version="V5">
+                                                <uix:NKeyboardShortcuts.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="vOoPZB4N0EGElXXfWLfNeg" DesignTimeRectangle="253, 623, 796, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="1057e617-2f21-4ea2-a13d-60d15e04cbac" InformativeScreenshot="e3af96340eac33addf3c5949008c703c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_5HroIguk0Sj__ghgBOfjw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                </uix:NKeyboardShortcuts.Target>
+                                              </uix:NKeyboardShortcuts>
+                                              <uix:NCheckState DisplayName="Check App State 'thumb_up'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Timeout="180" Version="V5">
+                                                <uix:NCheckState.IfExists>
+                                                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </Sequence>
+                                                </uix:NCheckState.IfExists>
+                                                <uix:NCheckState.IfNotExists>
+                                                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </Sequence>
+                                                </uix:NCheckState.IfNotExists>
+                                                <uix:NCheckState.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="EIrghEHg90uXTlKUsORJkw" DesignTimeRectangle="419, 492, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='thumb_up' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='thumb_up' /&gt;" Guid="a9a49caf-4812-4963-bb2a-e970d8e9503e" InformativeScreenshot="4ab88d72ec858550ab2c403ddc82a095.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/eF8Y6ZB8tkaSud5Xz3yEsA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target DesignTimeRectangle="412, 485, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger response-feedback-button ms-button-borderless ms-button-icon ng-star-inserted' aaname='thumb_up' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='thumb_up' /&gt;" Guid="1f8e21dc-2155-464a-908d-52f9310a2e5b" SearchSteps="FuzzySelector" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NCheckState.Target>
+                                              </uix:NCheckState>
+                                              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                                                <ui:CommentOut.Body>
+                                                  <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,296" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="180" DisplayName="Click 'svg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,236" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="ayCMAhJACUSb7BDjdtJmpg" DesignTimeRectangle="297, 491, 20, 20" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' parentname='rerun-button' tag='svg' /&gt;" Guid="e19f14b6-e86f-4254-9ca4-0cf5b506c259" InformativeScreenshot="a703a891127663654a8586776765f77d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/FzaxnTK_nku8ZVJoHUEbHA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                  </Sequence>
+                                                </ui:CommentOut.Body>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </ui:CommentOut>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="10" DisplayName="Click 'content_copy'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="q-t7j3UTJECDFU21fdRxog" DesignTimeRectangle="969, 182, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='content_copy' parentid='mat-expansion-panel-header-0' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='content_copy' /&gt;" Guid="10cfdf99-b634-4350-b1f1-5806599ab07c" InformativeScreenshot="e38f9457b58c93ae970989cf35be1049.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/7LT2x8yLt0-9QuVDaLRtaw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target DesignTimeRectangle="962, 175, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Copy code to clipboard' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger ms-button-borderless ms-button-icon ng-star-inserted' aaname='content_copy' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='content_copy' /&gt;" Guid="a19e36db-abd6-425f-b274-20a838f157ee" SearchSteps="FuzzySelector" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                              </uix:NClick>
+                                              <ui:GetFromClipboard TimeoutMS="{x:Null}" DisplayName="Get From Clipboard" sap:VirtualizedContainerService.HintSize="652,48" sap2010:WorkflowViewState.IdRef="GetFromClipboard_1">
+                                                <ui:GetFromClipboard.Result>
+                                                  <OutArgument x:TypeArguments="x:String">[JsonOutput]</OutArgument>
+                                                </ui:GetFromClipboard.Result>
+                                              </ui:GetFromClipboard>
+                                            </Sequence>
+                                          </ActivityAction>
+                                        </uix:NApplicationCard.Body>
+                                        <uix:NApplicationCard.OCREngine>
+                                          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                            <ActivityFunc.Argument>
+                                              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                            </ActivityFunc.Argument>
+                                          </ActivityFunc>
+                                        </uix:NApplicationCard.OCREngine>
+                                        <uix:NApplicationCard.TargetApp>
+                                          <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="flzoONJ9C0Cy1tzeMLYr1Q" IconBase64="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" InformativeScreenshot="0q6c_j2obyU6ODnK7acpykQ" Reference="uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg" Selector="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" Url="https://aistudio.google.com/prompts/new_chat" Version="V3">
+                                            <uix:TargetApp.SapInfo>
+                                              <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                                            </uix:TargetApp.SapInfo>
+                                          </uix:TargetApp>
+                                        </uix:NApplicationCard.TargetApp>
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </uix:NApplicationCard>
+                                    </Sequence>
+                                  </TryCatch.Try>
+                                  <TryCatch.Catches>
+                                    <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                                      <ActivityAction x:TypeArguments="s:Exception">
+                                        <ActivityAction.Argument>
+                                          <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                        </ActivityAction.Argument>
+                                        <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:Return sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Return_1" />
+                                        </Sequence>
+                                      </ActivityAction>
+                                    </Catch>
+                                  </TryCatch.Catches>
+                                  <TryCatch.Finally>
+                                    <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </Sequence>
+                                  </TryCatch.Finally>
+                                </TryCatch>
+                                <Sequence DisplayName="saving to the yummynepal" sap:VirtualizedContainerService.HintSize="686,2277" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Add from JSON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_48" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cxseBqHPDU6HZy86WNYYtg" DesignTimeRectangle="590, 411, 153, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Add from JSON' tag='BUTTON' /&gt;" Guid="bcfe15db-220e-4967-a099-0796ab8e62d4" InformativeScreenshot="0283a57f363f503601f38a754a87ca87.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/nrYayqyxFEO_8rhaimuZeg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NMouseScroll.SearchedElement>
+                                      <uix:SearchedElement>
+                                        <uix:SearchedElement.InUiElement>
+                                          <InArgument x:TypeArguments="ui:UiElement" />
+                                        </uix:SearchedElement.InUiElement>
+                                        <uix:SearchedElement.OutUiElement>
+                                          <OutArgument x:TypeArguments="ui:UiElement" />
+                                        </uix:SearchedElement.OutUiElement>
+                                        <uix:SearchedElement.Target>
+                                          <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="aV-cLSt9gUynHKRRPugCTw" DesignTimeRectangle="813, 649, 68, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Cancel' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="9dfe3564-8cb8-4611-b49f-b334d5808b8c" InformativeScreenshot="5b70bb6e8afa9590c58c5989cc6a4f83.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kd9e_dqr7USuhBN1S_nb5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:SearchedElement.Target>
+                                        <uix:SearchedElement.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:SearchedElement.Timeout>
+                                      </uix:SearchedElement>
+                                    </uix:NMouseScroll.SearchedElement>
+                                  </uix:NMouseScroll>
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'TEXTAREA(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                                    <uix:NKeyboardShortcuts.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="suq3K_viBEymkw9D7N-D3Q" DesignTimeRectangle="371, 351, 625, 260" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d3c044f8-6b75-48bb-b585-e92946bb9527" InformativeScreenshot="984556ebaaa9e268b3b0e4f9eca3edae.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/KbCAiXq560iQ51ijv3IZuQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NKeyboardShortcuts.Target>
+                                  </uix:NKeyboardShortcuts>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Import menu'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_49" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="p9o9nFg5bUKF1zMJE0CvOQ" DesignTimeRectangle="889, 649, 107, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Import menu' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="afcddede-e33b-4f2a-908b-254f4af7deb6" InformativeScreenshot="9a79f8771798f08703d30fc50a20aee1.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/rIKgxilfPkmzB1Llcx4d0A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <uix:NCheckState DisplayName="Check App State '15 item(s), 1 option gr…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Timeout="120" Version="V5">
+                                    <uix:NCheckState.IfExists>
+                                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </Sequence>
+                                    </uix:NCheckState.IfExists>
+                                    <uix:NCheckState.IfNotExists>
+                                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </Sequence>
+                                    </uix:NCheckState.IfNotExists>
+                                    <uix:NCheckState.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="sY3fJ1XbOUy7gm5Kk2xXqQ" DesignTimeRectangle="384, 587, 16, 16" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p&amp;gt;svg' parentid='radix-_r_3_' tag='svg' /&gt;" Guid="2fe1fe53-09c2-4d22-9974-e6d0e93ec134" InformativeScreenshot="115c80c008ce0a4938a2cba21727238f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/G11606AXak-Z1_luhvc8UA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NCheckState.Target>
+                                  </uix:NCheckState>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Done'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_50" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="nZhDJ9KoOk-KS-jR5C4D7w" DesignTimeRectangle="824, 649, 57, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="3958e9df-a6b4-4671-a4c0-2a5e395f08e0" InformativeScreenshot="7cac8322cc10c40033dcdcde2c3f8ffe.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/-TT2GLVAikuncGX6A0aBNg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ready for AI'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_51" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="wwTpBLS0lkiIehh4O2JV8Q" DesignTimeRectangle="865, 207, 93, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Ready for AI' tag='BUTTON' /&gt;" Guid="f51463a2-9938-49e0-9829-f8c9a92ddf19" InformativeScreenshot="d7edc667a13a050e6871b571a7a8077f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/I9ISkqxDT0mhbk9B6lNvDQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_52" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="HOt9FCQ24k6OwfSabunHZg" DesignTimeRectangle="682, 207, 56, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Verify' tag='BUTTON' /&gt;" Guid="a4bf7cbe-acdf-4d7d-a416-cb23326a1413" InformativeScreenshot="954dae3cca43cc33bb231c024a96e550.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/xKluZDE7u0yeegDS-XcKWQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Done(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,185" sap2010:WorkflowViewState.IdRef="NClick_53" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cTFMKkML9E-6coISmtYjng" DesignTimeRectangle="1127, 207, 53, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' tag='BUTTON' /&gt;" Guid="4d506e53-2b08-4a3c-a8d3-861ca5f6d22c" InformativeScreenshot="0446309e825b5da615e129c4da55f59b.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Dth0dUmWukKpgE1O1lYhgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                </Sequence>
+                              </Sequence>
+                            </ActivityAction>
+                          </ui:RetryScope.ActivityBody>
+                          <ui:RetryScope.Condition>
+                            <ActivityFunc x:TypeArguments="x:Boolean" />
+                          </ui:RetryScope.Condition>
+                        </ui:RetryScope>
+                      </Sequence>
+                    </TryCatch.Try>
+                    <TryCatch.Catches>
+                      <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+                        <ActivityAction x:TypeArguments="s:Exception">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="756,601" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="722,194" sap2010:WorkflowViewState.IdRef="NClick_40" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="HOt9FCQ24k6OwfSabunHZg" DesignTimeRectangle="682, 207, 56, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Verify' tag='BUTTON' /&gt;" Guid="a4bf7cbe-acdf-4d7d-a416-cb23326a1413" InformativeScreenshot="954dae3cca43cc33bb231c024a96e550.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/xKluZDE7u0yeegDS-XcKWQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="722,347" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                              <ui:CommentOut.Body>
+                                <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,245" sap2010:WorkflowViewState.IdRef="Sequence_27">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Done(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,185" sap2010:WorkflowViewState.IdRef="NClick_39" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cTFMKkML9E-6coISmtYjng" DesignTimeRectangle="1127, 207, 53, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' tag='BUTTON' /&gt;" Guid="4d506e53-2b08-4a3c-a8d3-861ca5f6d22c" InformativeScreenshot="0446309e825b5da615e129c4da55f59b.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Dth0dUmWukKpgE1O1lYhgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                </Sequence>
+                              </ui:CommentOut.Body>
+                            </ui:CommentOut>
+                          </Sequence>
+                        </ActivityAction>
+                      </Catch>
+                    </TryCatch.Catches>
+                    <TryCatch.Finally>
+                      <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="756,25" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </TryCatch.Finally>
+                  </TryCatch>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="8bCoXjAHMk2rbA39FOpiUQ" IconBase64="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" InformativeScreenshot="a3a6bb9b8a283429ab45b3dfa5b73445.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg" Selector="&lt;html app='chrome.exe' title='New tab' /&gt;" Url="https://yummynepal.com/directory" Version="V3">
+                <uix:TargetApp.SapInfo>
+                  <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                </uix:TargetApp.SapInfo>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:InterruptibleWhile.Body>
+    </ui:InterruptibleWhile>
+  </Sequence>
+</Activity>

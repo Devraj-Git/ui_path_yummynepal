@@ -1,0 +1,174 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="test" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="test_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="test" sap:VirtualizedContainerService.HintSize="802,1257" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Google Maps" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,1234" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="8e94a74e-d523-4018-b773-e4c4434dba60" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1039" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NForEachUiElement DisplayName="For Each UI Element 'DIV'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="452,979" sap2010:WorkflowViewState.IdRef="NForEachUiElement_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="8e94a74e-d523-4018-b773-e4c4434dba60" Version="V5">
+              <uix:NForEachUiElement.Body>
+                <ActivityAction x:TypeArguments="x:Int32">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,751" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentIndex" />
+                      <Variable x:TypeArguments="ui:Image" Name="fullScreenshot" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTakeScreenshot DelayBefore="1" DisplayName="Take Screenshot 'CANVAS(1)'" FileName="[&quot;D:\ui_path_temp_photo\image_&quot; + Now.ToString(&quot;yyyyMMdd_HHmmss_fff&quot;) + &quot;.png&quot;]" FileNameMode="None" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTakeScreenshot_1" OutImage="[fullScreenshot]" SaveScreenshotTo="Image" ScopeIdentifier="8e94a74e-d523-4018-b773-e4c4434dba60" Version="V5">
+                      <uix:NTakeScreenshot.Target>
+                        <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="Dt4jFzd57Uq3pip3yylqhw" DesignTimeRectangle="8, 95, 1366, 633" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='CANVAS' /&gt;" Guid="90c55e69-6dd6-4381-bc38-8c47caeb3d57" InformativeScreenshot="c3b6b3b2aa1d68b009684e86340e84e2.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ewOXtPbqok6pvWb91jBH6Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NTakeScreenshot.Target>
+                    </uix:NTakeScreenshot>
+                    <ui:InvokeCode ContinueOnError="{x:Null}" Code="Using bmp As New System.Drawing.Bitmap(in_Image)&#xA;    Dim cropArea As New System.Drawing.Rectangle(in_X, in_Y, in_Width, in_Height)&#xA;    Using croppedBmp As System.Drawing.Bitmap = bmp.Clone(cropArea, bmp.PixelFormat)&#xA;        croppedBmp.Save(in_OutputPath, System.Drawing.Imaging.ImageFormat.Png)&#xA;    End Using&#xA;End Using" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="416,394" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+                      <ui:InvokeCode.Arguments>
+                        <InArgument x:TypeArguments="ui:Image" x:Key="in_Image">[fullScreenshot]</InArgument>
+                        <InArgument x:TypeArguments="x:Int32" x:Key="in_X">200</InArgument>
+                        <InArgument x:TypeArguments="x:Int32" x:Key="in_Y">150</InArgument>
+                        <InArgument x:TypeArguments="x:Int32" x:Key="in_Width">800</InArgument>
+                        <InArgument x:TypeArguments="x:Int32" x:Key="in_Height">600</InArgument>
+                        <InArgument x:TypeArguments="x:String" x:Key="in_OutputPath">["D:\ui_path_temp_photo\cropped_" + Now.ToString("yyyyMMdd_HHmmss_fff") + ".png"]</InArgument>
+                      </ui:InvokeCode.Arguments>
+                    </ui:InvokeCode>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NForEachUiElement.Body>
+              <uix:NForEachUiElement.NextLink>
+                <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" CVScreenId="9d5c9b62-3260-432f-8bcc-f0f9764335b1" CvElementArea="698, 638, 45, 45" CvType="Icon" DesignTimeRectangle="701, 640, 40, 40" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="7d395088-8691-4a6e-b71c-2be848f3f0c9" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEBSURBVFhH7dm7isJAFMbxeVebGFsRXLUX3S0UXOMFH0As1ZUtFMEHUBZBQwJeQARRLLwsWHwyyqSI5SlmhFP8m5MJ+ZF0J2KzHEFWddaw7SsikZvWLOuMfPYPg14d/Z8ahMRl0seXg7pLxLcY/jYgas46GH4W/zFenOAd9CSfLQ3K85WbQsTs50BeCN+gK4WMWhcIpdX55sJJi3IFwPAh3TGQGgOpMZAaA6kxkBoDqTGQGgOpMZAaA6kxkBoDqTGQGgOpvR/Q2PWb2kubuMC0oxcI59sPtKatgEvFGcTS6yKd2gdDU/pI7uBOmhLYxsrvoFL2jfgNIT9rqTCHO249ugM2XDIJqLAidgAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset X="0" Y="0" />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NForEachUiElement.NextLink>
+              <uix:NForEachUiElement.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" ContentHash="B63Pi3roNEyIn8v4MFLTmg" DesignTimeRectangle="641, 680, 100, 0" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='vsohId' tag='DIV' /&gt;" Guid="d3c4f272-08f1-4571-a1a3-c6652aa92282" InformativeScreenshot="db52751c5e4dbcbcbae550436dad9dbb.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/1pO3Tbbd80K10ozwml7l7Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NForEachUiElement.Target>
+              <uix:NForEachUiElement.Variables>
+                <Variable x:TypeArguments="ui:UiElement" Name="CurrentElement" />
+                <Variable x:TypeArguments="x:String" Name="CurrentElement_Label" />
+              </uix:NForEachUiElement.Variables>
+              <uix:NForEachUiElement.VariablesMetadata>
+                <scg:List x:TypeArguments="uix:VariableMetadata" x:Key="Column0" Capacity="4">
+                  <uix:VariableMetadata Name="CurrentElement" Type="ui:UiElement" />
+                  <uix:VariableMetadata Name="CurrentElement_Label" Type="x:String" />
+                </scg:List>
+              </uix:NForEachUiElement.VariablesMetadata>
+            </uix:NForEachUiElement>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="ooqvt_u8pEa7TLW3HVGJmg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxEAAAsRAX9kX5EAAAaNSURBVFhHxZZpVFRlGMf7orLcYUkSDMFKBDUR0NQKCCulUMlwS0KYuXOHcUTTzDU1UnBBXCAt3DiSIaXikiw5O8iwBAQU6ERJWpmAFWgIODBz779zKc7pvJfB6Ut9+J058z//53n+7/O+H+4jAB75PxEItpC1y5CetPP61eU7W3+N3nOnJTLt58pZGY1bSZ8tCARrNG1Oi7+ySm/6bE0T0jb8ho2bOyFN7EXUdhYzkzk8v4PF1N0WTDnQ3hGQWR9D1ltDIAxEa3zybSOTC0OCAedXNyJjfQsS3+2AIrEHi7axCE/iELKDw9RdLIJSzAjY/wATDv/0C9lnIAQCyf1o+b2WJSlopLNRsUyP/FUNOLH2FnZuuotV75kQvc2CiCQOof0B9pjhv68LEw7ehc/Rm51kPxKB8E9MCyLbOiJlaF30Pr6Py0SVXAnVylpkr7mBfRvbsG5rN+LeN2NuEoewZA7TdrMISu3BxAP34Xfod4w5fBueWfWDhhAI/ViWhFaawufi/pw4tC7chOtLM1Ajy4c24Uucefs6Dq6/g81bOsEk9mLedhYv7uAwfbcFgakmjE//Az4ftcL76E08ntkIlxzNd2T/QQOwy6aMt8ycwfXMikBnRDTuzF+Lpph01DDnoU8oRfbqWu6DTYar/f55qTeMISld3PTdZgTs7YZfehueyLiFkce/h1tWHZyzK2B/4UQQOcdqAMui6UbzS2EwzQpHZ8QC/Dr/LTS9mYoaaQ7KVxzII/39TDpSp356/z2MOXgHnkebMDyrHqJPKmCfo4fd+VM/kn6rAczhwWzvzFD0RLyMzshI/LZQhhtLt6NRtraC9JJ4ZZXUeX/0Mx47boTTycq+4cNOF2LouU850ssjENjlQVGWV5+DeU4weueF4MGCcLTHLEFLrNRCeq0x/ONy1iWrGg45xRh2pgBDzp3BkAsn4FCY+DrpFRSzisAPLFHPwLLwGVhipqKHDkGHIgLt8tlG0msNp9xTTVR2EexO52Fo7qcYcvE4hl5Kh8MXG/aRXkExu9o/g5UEgJX5g13pj953AtC15Tm0rQlJJL3WoC4d2GZ/9gLszp2E3ecZGJa3F3YFSXBUrdpPegXFlk3jDrNr/cBt9IXlvbEwp/ihO20C7m2ecpr0WsMxPznb7sIx2F1Kg13BDtgXboHj5fWgVAobNrDT5wiXMhrcfm9YPvRCT6YXOk4/ifa9E1tJrzUcCrbcdMjfBfvCRDhc3gBKuRqUcgUoFbOH9AqK2UNPBLIn3MGddIf5Mw90X/RAm9ITt/LGDPiKB8JRuZ51VK6DIz9YnQCRehlEGhlEasl40iso5jHnjrCYCx5Fj8oN9/Uj0FzmidoqHzTkTmwhvSQi1YrrItVKiFTLIVLLIVLzg6UQqele0ssjEHhMee7XHhhc0VX+KNorR+BGjTdKascjq+ZZnL08/XfS34+LWt5MqeSgVPEQqWRw4gdraIi0Ej5EGem3GqBT5zHp7lduXHudG5q/Hglj/ZNQfeOPQ7WhUFRGYrEhiovVvdYcpYvKf1b7RqGXRtLspJZz/GBKHQ9KIwOlZvpO7qSm+dNzIrXcj5xjNQBPa6Xn2dvXPPDDtVH46qovLtZPxp7al8BUvY6w0mj4FovhrqPhouGH8MPi+05OqZbB8e8tUCp+/QyvZZL9HxqA57uG0bfqjU+hxDgBpxqmIal2FuIqFyKsLAZ+xRKM1NNw1UrhpOHv+K/hlFIOSqn4i77/ih/IvjYH4DF8O66rwBiIY1eDsbVuNmKqFmNGeSyeLqExSk9juI6GM78FDdN3731vQLkclDKB/x30W8CmAOcbJ/vmfDvNlNbwItZ9HYk3qpfghTIx/EukGF0kxQgdvwU+BA2Rhl/335tQKUyUKt6H7EciEAYizTjDJ7nhlQcJdfMxvyoGYRU0JpUyeKpYCg+dBK5aCZw1kr6r4B8fpWZMIrV0LNlnIASCNTY0zH2ZqVvEvlYdhxcqpAgsZeBzRdr3DobrxHDW8gFoHs5JQ0eQ9dYQCIMRV7c4dk61mA0tZxBUymDsFSk8i/oDiOGsEbPOWrGCrBsMgfAwZlfHpgZXyDDZwMCvhMGoIhpuOglc+ABa8WHS/zAEgi0EV9DVkw0y+JVI4V1E4zGdGK5acQPpswWBYAtTy2ivSQam2/eKFF5FEj6AyVUnHk36bEEg2Mq4EulGn2IpN0ov4a/A5o8VEoHwb/AqpmPc9ZKlpP5vEAj/NX8CvC8MOyzT7mIAAAAASUVORK5CYII=" InformativeScreenshot="561b3dc86453a13bdf5523871acef57f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/jgJeTxRUyk6kuui3UdiKpw" Selector="&lt;html app='chrome.exe' title='Google Maps' /&gt;" Url="https://www.google.com/maps" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

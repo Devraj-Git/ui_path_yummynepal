@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9TcZVY5DP0WNzU6jU5FB6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="8, 95, 1366, 633" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='CANVAS' /&gt;" Guid="04c15d04-c297-4eef-b113-25c4cd5fa258" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bce79ea538ce972f6609533babdc218d.jpg" xmlns="">0UyAfH3GoK0CQUZhSe_GQuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qjwMTpiQFkK82DoCnD9WLQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667051,85.3224484,17z/data=!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" CVScreenId="bc8ef09c-dbb2-4472-a5ae-d028e485ce9f" CvElementArea="506, 402, 18, 20" CvType="ArrowButton" DesignTimeRectangle="504, 400, 24, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='' tag='SPAN' /&gt;" Guid="78b745b9-4b8d-4ed1-aeb2-de1c5d57c228" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e32b400c0ccb50330668ab6dde75672a.jpg" xmlns="">0pEur_jUkAEavn9cyWUxbhw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

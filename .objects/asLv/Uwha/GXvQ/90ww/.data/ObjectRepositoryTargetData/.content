@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lkf5pHUdqkS-Dv0J_aEB6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com/project/dfa90b57-eaf4-44dc-92df-434dac0d64c5/edit/e5782150-434d-4b4c-b857-fd9c3b028005" DesignTimeRectangle="1141, 218, 128, 36" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='2K Upscaled ' aria-role='menuitem' tag='BUTTON' /&gt;" Guid="fc854c85-cae1-4fe1-98fc-0b1024246e1b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 19:52' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="45bfd112a1f807674f7a673d414d6e64.jpg" xmlns="">0BYch9BKbW0W1ysk802ZtdQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

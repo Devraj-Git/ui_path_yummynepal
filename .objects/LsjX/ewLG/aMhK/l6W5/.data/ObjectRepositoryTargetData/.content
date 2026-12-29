@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QRZk_vBkEk6xAEaU10exGA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" DesignTimeRectangle="16, 410, 402, 112" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='cRLbXd' tag='DIV' /&gt;" Guid="44ab1c1a-2cb1-409f-af2e-e51d8c4cd1a0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1abdb9192dff44a547c63cd0ccf357fe.jpg" xmlns="">0yyn4WXMsZEy2EbCbzgNfDg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ForEachUiElement</x:String>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

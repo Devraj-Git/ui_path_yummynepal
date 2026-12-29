@@ -1,0 +1,12 @@
+﻿{
+  "Name": "yummynepal",
+  "Type": "App",
+  "Id": "lXoIjL6b7kWX-IDy7wM5Mw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/lXoIjL6b7kWX-IDy7wM5Mw",
+  "Created": "2026-12-27T16:50:06.7979666Z",
+  "Updated": "2026-12-27T16:50:06.7979666Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

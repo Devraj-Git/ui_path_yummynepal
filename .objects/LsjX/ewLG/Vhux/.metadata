@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Google Flow - AI Creative Studio for V",
+  "Type": "Screen",
+  "Id": "Vhuxg33bUUq6KQVJhjkK4A",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/ewLGw91ekkmOUPf4L4orTw",
+  "Created": "2026-12-27T10:09:01.9794358Z",
+  "Updated": "2026-12-27T10:09:01.9794358Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "DIV",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "keFRH0y58k6u_n8kF20cRA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/keFRH0y58k6u_n8kF20cRA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "Created": "2026-12-27T10:52:26.6238286Z",
+  "Updated": "2026-12-27T10:52:26.6238286Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

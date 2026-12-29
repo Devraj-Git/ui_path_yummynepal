@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aIIHcvH2X0u9Sl-t_3rCSA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="aistudio.google.com/prompts/new_chat" DesignTimeRectangle="260, 676, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='add_circle' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='add_circle' /&gt;" Guid="ed3e6d73-9de3-42f1-b3d5-22787575dbad" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="253, 669, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Insert images, videos, audio, or files' tag='BUTTON' type='' class='mat-mdc-menu-trigger mat-mdc-tooltip-trigger ms-button-filter-chip ng-star-inserted' aaname='add_circle' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='add_circle' /&gt;" Guid="3a67e28e-3e6d-4a2d-92d0-60dd25ec7790" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="52e4df8ff6478c5a53ac130486eda3f6.jpg" xmlns="">06C-6EHilnk-7w0jWVo-9ug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "15 item(s), 1 option gr…",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "G11606AXak-Z1_luhvc8UA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/G11606AXak-Z1_luhvc8UA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-28T15:13:06.7680801Z",
+  "Updated": "2026-12-28T15:13:06.7680801Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

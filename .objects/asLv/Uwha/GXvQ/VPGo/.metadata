@@ -1,0 +1,14 @@
+﻿{
+  "Name": "download",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "VPGoiYcFsk2sAHk5nYJnMw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/VPGoiYcFsk2sAHk5nYJnMw",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/GXvQD9YsCUSTyqDfwtoSqg",
+  "Created": "2026-12-27T13:05:25.8910227Z",
+  "Updated": "2026-12-27T13:05:25.8910227Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Weavers Inn",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "87VXeL-900q8poXwaXy0wg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/87VXeL-900q8poXwaXy0wg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/nMI-rN2AOkS2UEHdxSKiNg",
+  "Created": "2026-12-27T04:39:52.0718812Z",
+  "Updated": "2026-12-27T04:39:52.0718812Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

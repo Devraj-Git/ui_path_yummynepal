@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="B63Pi3roNEyIn8v4MFLTmg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" DesignTimeRectangle="641, 680, 100, 0" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='vsohId' tag='DIV' /&gt;" Guid="d3c4f272-08f1-4571-a1a3-c6652aa92282" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="db52751c5e4dbcbcbae550436dad9dbb.jpg" xmlns="">0B-cJSKNgdku29f5md_SFoA</imageRef>
+    </TargetAnchorable>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataNextLink' /&gt;
+&lt;/Table&gt;</p:InArgument>
+    <TargetAnchorable x:Key="NextLinkTarget" BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" CVScreenId="9d5c9b62-3260-432f-8bcc-f0f9764335b1" CvElementArea="698, 638, 45, 45" CvType="Icon" DesignTimeRectangle="701, 640, 40, 40" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="7d395088-8691-4a6e-b71c-2be848f3f0c9" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEBSURBVFhH7dm7isJAFMbxeVebGFsRXLUX3S0UXOMFH0As1ZUtFMEHUBZBQwJeQARRLLwsWHwyyqSI5SlmhFP8m5MJ+ZF0J2KzHEFWddaw7SsikZvWLOuMfPYPg14d/Z8ahMRl0seXg7pLxLcY/jYgas46GH4W/zFenOAd9CSfLQ3K85WbQsTs50BeCN+gK4WMWhcIpdX55sJJi3IFwPAh3TGQGgOpMZAaA6kxkBoDqTGQGgOpMZAaA6kxkBoDqTGQGgOpvR/Q2PWb2kubuMC0oxcI59sPtKatgEvFGcTS6yKd2gdDU/pI7uBOmhLYxsrvoFL2jfgNIT9rqTCHO249ugM2XDIJqLAidgAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="0" Y="0" />
+      </TargetAnchorable.PointOffset>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

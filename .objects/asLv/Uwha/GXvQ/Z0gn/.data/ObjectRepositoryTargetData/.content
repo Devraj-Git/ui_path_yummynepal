@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="290sm1J8TEucXKcE9lUdYQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com/project/17b37bec-369b-447a-91d7-3c2eccd4d220" DesignTimeRectangle="1034, 544, 32, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' /&gt;" Guid="7c2e392d-59d8-4ea6-b162-69c5c5554c61" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 28 - 21:14' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d7b104b779e744dd83b84d7d1d7ca106.jpg" xmlns="">04ZmDGV_Kd0Kk-qgGrCiEHA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

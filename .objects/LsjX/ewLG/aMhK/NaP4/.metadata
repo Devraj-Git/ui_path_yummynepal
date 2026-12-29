@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CANVAS",
+  "Type": "Element",
+  "Id": "NaP4Wy12HUWfPbO3Y-69EQ",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/NaP4Wy12HUWfPbO3Y-69EQ",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/aMhKUUxGn0mqQ2knu4tzDQ",
+  "Created": "2026-12-27T05:16:43.8692579Z",
+  "Updated": "2026-12-27T05:16:43.8692579Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

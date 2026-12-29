@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'addNew project'",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "gbXfbtY4B064m_YmeJF-Aw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/gbXfbtY4B064m_YmeJF-Aw",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/iJJsJvCJM0WSIZEEYyU_aA",
+  "Created": "2026-12-27T10:16:34.6230198Z",
+  "Updated": "2026-12-27T10:16:34.6230198Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

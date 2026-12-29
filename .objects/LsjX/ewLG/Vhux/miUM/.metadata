@@ -1,0 +1,14 @@
+﻿{
+  "Name": "add",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "miUMz6yj0kmn75pvSjljdQ",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/miUMz6yj0kmn75pvSjljdQ",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "Created": "2026-12-27T10:17:45.5949256Z",
+  "Updated": "2026-12-27T10:17:45.5949256Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

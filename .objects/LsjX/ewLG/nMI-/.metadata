@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome New tab",
+  "Type": "Screen",
+  "Id": "nMI-rN2AOkS2UEHdxSKiNg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/nMI-rN2AOkS2UEHdxSKiNg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/ewLGw91ekkmOUPf4L4orTw",
+  "Created": "2026-12-27T04:22:13.7718597Z",
+  "Updated": "2026-12-27T04:22:13.7718597Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lSbf3StG5kKeN2ggGxT7vQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WjhZIikfZMXJIcWqhFyJfw0uQ594P4Owgm0M8lCiuQ-G5KHMQgxcKgFxlN3tRvaZCdND97fmiv2BcgX6MZMX7WoqKgI62J4342LKiKoKk3zR6699qz4laR7pWLaG_uf4dcy2NYPiQHLmhw%3Dw146-h195-k-no!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" DesignTimeRectangle="701, 640, 40, 40" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;button&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="3b46ec39-30d5-458c-86f2-3ce02c156dd2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b96bcfd09c8a1dfbba3445003140c3d7.jpg" xmlns="">08jTJYjpUcEOyl-bNDzYO1A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V_3KCcd0Ok-l9mqt3sfTLw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flow.google.com/project/b4869832-9add-4353-aab2-d3c9dd564b9b/edit/d4a9970a-1f17-4d0a-8057-b1eed2e99769" DesignTimeRectangle="1125, 124, 18, 18" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='download' tag='MAT-ICON' /&gt;" Guid="4fb3ef5f-6fe3-4403-b88e-ccebf41cd90b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Flow - Dec 27 - 18:36' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c84406aba6a0e4301e1196a60eb9815c.jpg" xmlns="">0CsAV0LSnJEmAO5DnPp73Jw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

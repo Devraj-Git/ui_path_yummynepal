@@ -1,0 +1,14 @@
+﻿{
+  "Name": "DIV(1)",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "sNhPKjrL10GDDaM8N3PVZw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/sNhPKjrL10GDDaM8N3PVZw",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/aMhKUUxGn0mqQ2knu4tzDQ",
+  "Created": "2026-12-27T06:08:08.2861196Z",
+  "Updated": "2026-12-27T06:08:08.2861196Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

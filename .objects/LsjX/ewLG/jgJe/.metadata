@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Google Maps",
+  "Type": "Screen",
+  "Id": "jgJeTxRUyk6kuui3UdiKpw",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/jgJeTxRUyk6kuui3UdiKpw",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/ewLGw91ekkmOUPf4L4orTw",
+  "Created": "2026-12-27T06:45:38.3862732Z",
+  "Updated": "2026-12-27T06:45:38.3862732Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

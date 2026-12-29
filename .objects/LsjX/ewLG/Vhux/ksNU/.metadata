@@ -1,0 +1,13 @@
+﻿{
+  "Name": "cropped_20261227_154834…",
+  "Type": "Element",
+  "Id": "ksNUAWvxdka2aPcTvgoQdA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/ksNUAWvxdka2aPcTvgoQdA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "Created": "2026-12-27T10:34:45.9276909Z",
+  "Updated": "2026-12-27T10:34:45.9276909Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

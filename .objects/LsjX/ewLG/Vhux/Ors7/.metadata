@@ -1,0 +1,14 @@
+﻿{
+  "Name": "arrow_forward",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "Ors73IPuiEWRTrLTfw83lg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/Ors73IPuiEWRTrLTfw83lg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "Created": "2026-12-27T10:53:36.5212139Z",
+  "Updated": "2026-12-27T10:53:36.5212139Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

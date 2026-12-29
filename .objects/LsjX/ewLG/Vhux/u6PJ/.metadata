@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Todaycropped_20261227_1…",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "u6PJY0UN_Ui5-oTfV8EO7g",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/u6PJY0UN_Ui5-oTfV8EO7g",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/Vhuxg33bUUq6KQVJhjkK4A",
+  "Created": "2026-12-27T10:50:04.072494Z",
+  "Updated": "2026-12-27T10:50:04.072494Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

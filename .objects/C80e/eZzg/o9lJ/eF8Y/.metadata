@@ -1,0 +1,14 @@
+﻿{
+  "Name": "thumb_up",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "eF8Y6ZB8tkaSud5Xz3yEsA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/eF8Y6ZB8tkaSud5Xz3yEsA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg",
+  "Created": "2026-12-28T16:04:37.3810498Z",
+  "Updated": "2026-12-28T16:04:37.3810498Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
