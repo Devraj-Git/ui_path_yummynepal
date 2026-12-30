@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Copy image address",
+  "Type": "Element",
+  "Id": "D0uX4cMMYEmUBKvesDDDHg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/D0uX4cMMYEmUBKvesDDDHg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/TE7wrx7m2kKcOGSCT8B8og",
+  "Created": "2026-12-29T13:57:49.7572456Z",
+  "Updated": "2026-12-29T13:57:49.7572456Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

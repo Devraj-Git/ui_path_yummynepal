@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add link",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "hLhdsAXTO0y_QutHPZvxtA",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/hLhdsAXTO0y_QutHPZvxtA",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-29T14:01:13.1726839Z",
+  "Updated": "2026-12-29T14:01:13.1726839Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

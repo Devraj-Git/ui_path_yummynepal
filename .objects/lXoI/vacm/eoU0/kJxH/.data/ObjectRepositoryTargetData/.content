@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7hWSqZa_00OSZkWD-xAzHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="yummynepal.com/directory/644" DesignTimeRectangle="220, 481, 829, 38" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;input' tag='INPUT' /&gt;" Guid="16ad21ef-0eca-43ac-a6a2-fcb7a946d98d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="89250f6b532828dce3dd1449ff4fb9b3.jpg" xmlns="">0Lqk6UmTehE-Kp4Xh6quRWA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "City Lalitpur",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "E2JzPI1Oi0mYzfxLnALC-Q",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/E2JzPI1Oi0mYzfxLnALC-Q",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-29T13:49:04.077491Z",
+  "Updated": "2026-12-29T13:49:04.077491Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

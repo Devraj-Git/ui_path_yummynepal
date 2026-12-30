@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Type Into 'TEXTAREA ti6dpd'",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "eUtAL-CWzk-gxhfAlAcqag",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/eUtAL-CWzk-gxhfAlAcqag",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/sQnqw7j3BEG6vF_9s9J60g",
+  "Created": "2026-12-29T15:00:16.2837183Z",
+  "Updated": "2026-12-29T15:00:16.2837183Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

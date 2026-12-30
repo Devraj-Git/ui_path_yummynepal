@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4-YksL2inkK5I1BOt1TsNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="33, 254, 252, 145" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='HsbbGb' tag='IMG' /&gt;" Guid="6a88cba5-2e34-4dc5-8378-6abad8da1705" ScopeSelectorArgument="&lt;html app='chrome.exe' title='KIMCHI THE RESTAURANT Pimbahal Marg, Lalitpur, Bagmati Province 44600 - Google Search' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1fe514aaf3cd4b4a6446146733ea28ad.jpg" xmlns="">0ipppVJ6jmU6mCviTJHDWHQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

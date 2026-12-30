@@ -54,6 +54,7 @@
       <x:String>UiPath.CV</x:String>
       <x:String>UiPath.CV.Activities</x:String>
       <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -125,6 +126,7 @@
       <AssemblyReference>System.IO.Packaging</AssemblyReference>
       <AssemblyReference>UiPath.CV</AssemblyReference>
       <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
@@ -133,7 +135,7 @@
       <x:Boolean x:Key="ShouldExpandAll">False</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="868,9956" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="955,5983" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Int32" Default="[0]" Name="totalCount" />
       <Variable x:TypeArguments="x:String" Name="GetLength" />
@@ -143,25 +145,26 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="864,9933" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="864,5960" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
       <ui:InterruptibleWhile.Body>
-        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="862,9811" sap2010:WorkflowViewState.IdRef="Sequence_19">
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="862,5838" sap2010:WorkflowViewState.IdRef="Sequence_19">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="yummynepal" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="828,9751" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V2" WindowResize="Maximize">
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="yummynepal" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="828,5778" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V2" WindowResize="Maximize">
             <uix:NApplicationCard.Body>
               <ActivityAction x:TypeArguments="x:Object">
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                 </ActivityAction.Argument>
-                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="826,9556" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="826,5583" sap2010:WorkflowViewState.IdRef="Sequence_2">
                   <Sequence.Variables>
                     <Variable x:TypeArguments="x:String" Default="[&quot;D:\ui_path_temp_photo\&quot;+RestaurantName]" Name="RootImageFolder" />
                     <Variable x:TypeArguments="x:String" Name="RestaurantName" />
                     <Variable x:TypeArguments="x:String" Name="JsonOutput" />
+                    <Variable x:TypeArguments="x:String" Name="Address" />
                   </Sequence.Variables>
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -179,7 +182,7 @@
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                   </uix:NClick>
-                  <uix:NGetText DisplayName="Get Text 'Weavers Inn'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="792,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" TextString="[RestaurantName]" Version="V5">
+                  <uix:NGetText DisplayName="Get Text 'Weavers Inn'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="722,143" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" TextString="[RestaurantName]" Version="V5">
                     <uix:NGetText.Target>
                       <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="TtsEUzczpkK3TLCfJE-tjQ" DesignTimeRectangle="269, 259, 407, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;div&amp;gt;div&amp;gt;p' tag='P' /&gt;" Guid="446b586b-f27c-41c5-a0dc-9a7f1e057905" InformativeScreenshot="0a395efe1166854d07aed63010961e7c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/87VXeL-900q8poXwaXy0wg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                     </uix:NGetText.Target>
@@ -208,7 +211,7 @@
                       <InArgument x:TypeArguments="x:String">["D:\ui_path_temp_photo\"+RestaurantName]</InArgument>
                     </Assign.Value>
                   </Assign>
-                  <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="792,8596" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+                  <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="792,4623" sap2010:WorkflowViewState.IdRef="TryCatch_2">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -216,15 +219,15 @@
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                     <TryCatch.Try>
-                      <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="790,7838" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                      <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="486,4221" sap2010:WorkflowViewState.IdRef="Sequence_23">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <If Condition="[System.IO.Directory.Exists(RootImageFolder) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="756,4363" sap2010:WorkflowViewState.IdRef="If_1">
+                        <If Condition="[System.IO.Directory.Exists(RootImageFolder) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="452,304" sap2010:WorkflowViewState.IdRef="If_1">
                           <If.Then>
-                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="754,25" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_35">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -234,26 +237,26 @@
                             </Sequence>
                           </If.Then>
                           <If.Else>
-                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="754,4167" sap2010:WorkflowViewState.IdRef="Sequence_36">
+                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_36">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Map Chrome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="720,4107" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V2" WindowResize="Maximize">
+                              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Map Chrome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V2" WindowResize="Maximize">
                                 <uix:NApplicationCard.Body>
                                   <ActivityAction x:TypeArguments="x:Object">
                                     <ActivityAction.Argument>
                                       <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                     </ActivityAction.Argument>
-                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="718,3912" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,2422" sap2010:WorkflowViewState.IdRef="Sequence_4">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text Address a…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,297" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RestaurantName)]" Version="V5">
+                                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'editable text Address a…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,297" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RestaurantName)]" Version="V5">
                                         <uix:NTypeInto.Target>
                                           <uix:TargetAnchorable BrowserURL="google.com/maps/@27.7250048,85.3344256,13z" CVScreenId="616f0cc9-f531-4785-8ae3-7247e20ac215" ContentHash="zu-8KWc4OkKk3AeV-8NgFA" CvTextArea="119, 126, 136, 18" CvTextArgument="Search Google Maps" CvType="Text" DesignTimeRectangle="120, 122, 262, 24" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='ucc-1' tag='INPUT' type='' class='UGojuc fontBodyMedium EmSKud lpggsf ' aaname='Search Google Maps' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4fe71af7-eb91-4269-ad2c-74034bc7dd1a" InformativeScreenshot="09e4beceb603956263842191e9b3f607.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/1R6iR2h5tkuTMWQp38IatQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Maps' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                             <uix:TargetAnchorable.Anchors>
@@ -274,7 +277,7 @@
                                           </uix:VerifyExecutionTypeIntoOptions>
                                         </uix:NTypeInto.VerifyOptions>
                                       </uix:NTypeInto>
-                                      <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="684,1003" sap2010:WorkflowViewState.IdRef="TryCatch_3">
+                                      <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="452,1003" sap2010:WorkflowViewState.IdRef="TryCatch_3">
                                         <TryCatch.Try>
                                           <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,296" sap2010:WorkflowViewState.IdRef="Sequence_28">
                                             <sap:WorkflowViewStateService.ViewState>
@@ -325,12 +328,12 @@
                                           </Sequence>
                                         </TryCatch.Finally>
                                       </TryCatch>
-                                      <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="aria-label" DisplayName="Get Attribute 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,247" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[GetLength]" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                      <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="aria-label" DisplayName="Get Attribute 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,247" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[GetLength]" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
                                         <uix:NGetAttributeGeneric.Target>
                                           <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667004,85.3250233,3a,75y,90t/data=!3m7!1e2!3m5!1sCIABIhCGSLBcjfllmnkYwb0QgA_P!2e10!3e12!7i1080!8i1440!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="T1bfSf4USkyj4DMVp7IDlw" DesignTimeRectangle="112, 410, 112, 112" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Photo * of *' tag='BUTTON' /&gt;" Guid="e964b5b1-adf6-4d41-9533-98dd11a3c4c1" InformativeScreenshot="04316d4545ae47fa9049736528b5594d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/HPhDzALV5ECHAUiBBKdvVg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                         </uix:NGetAttributeGeneric.Target>
                                       </uix:NGetAttributeGeneric>
-                                      <Assign DisplayName="Total images of menus" sap:VirtualizedContainerService.HintSize="684,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                      <Assign DisplayName="Total images of menus" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_2">
                                         <Assign.To>
                                           <OutArgument x:TypeArguments="x:Int32">[totalCount]</OutArgument>
                                         </Assign.To>
@@ -338,17 +341,17 @@
                                           <InArgument x:TypeArguments="x:Int32">[CInt(GetLength.Split(" "c).Last)]</InArgument>
                                         </Assign.Value>
                                       </Assign>
-                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'IMG'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,245" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'IMG'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,245" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
                                         <uix:NClick.Target>
                                           <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667051,85.3224484,17z/data=!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" ContentHash="nij3nirjE0WlYKfFUGZzWQ" DesignTimeRectangle="112, 410, 112, 112" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='DaSXdd' tag='IMG' /&gt;" Guid="8e3e4af9-0ea9-4a94-b448-1724d9b409f8" InformativeScreenshot="9e2cbd3979540ed130e660b5ac01148c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/8cPcUBFiVESyA9nrjdySfA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                         </uix:NClick.Target>
                                       </uix:NClick>
-                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Label'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="684,245" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Label'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,245" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a9f03b48-b4cb-44f6-8e6d-3e03b3b9a35b" Version="V5">
                                         <uix:NClick.Target>
                                           <uix:TargetAnchorable BrowserURL="google.com/maps/place/Weavers+Inn/@27.6667051,85.3224484,17z/data=!4m10!3m9!1s0x39eb190fb56127d5:0xc96d070fb946df61!5m2!4m1!1i2!8m2!3d27.6667004!4d85.3250233!10e9!16s%2Fg%2F11ny0qd2l6" CVScreenId="bc8ef09c-dbb2-4472-a5ae-d028e485ce9f" ContentHash="qjwMTpiQFkK82DoCnD9WLQ" CvElementArea="506, 402, 18, 20" CvType="ArrowButton" DesignTimeRectangle="504, 400, 24, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='' tag='SPAN' /&gt;" Guid="78b745b9-4b8d-4ed1-aeb2-de1c5d57c228" InformativeScreenshot="e32b400c0ccb50330668ab6dde75672a.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Zt0GqSZsAEqaTpd2KSVMSQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Weavers Inn - Google Maps' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                                         </uix:NClick.Target>
                                       </uix:NClick>
-                                      <ui:RepeatNumberOfTimesX DisplayName="Repeat Number of Times" sap:VirtualizedContainerService.HintSize="684,1640" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_1" NumberOfTimes="[Math.Max(1, Math.Min(13, totalCount - 1))]" StartAt="1">
+                                      <ui:RepeatNumberOfTimesX DisplayName="Repeat Number of Times" sap:VirtualizedContainerService.HintSize="452,150" sap2010:WorkflowViewState.IdRef="RepeatNumberOfTimesX_1" NumberOfTimes="[Math.Max(1, Math.Min(13, totalCount - 1))]" StartAt="1">
                                         <ui:RepeatNumberOfTimesX.Body>
                                           <ActivityAction x:TypeArguments="x:Int32">
                                             <ActivityAction.Argument>
@@ -414,7 +417,7 @@
                                 </uix:NApplicationCard.TargetApp>
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
@@ -422,7 +425,7 @@
                             </Sequence>
                           </If.Else>
                         </If>
-                        <If Condition="[System.IO.Directory.Exists(RootImageFolder &amp; &quot;_generated&quot;) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder &amp; &quot;_generated&quot;).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="756,304" sap2010:WorkflowViewState.IdRef="If_2">
+                        <If Condition="[System.IO.Directory.Exists(RootImageFolder &amp; &quot;_generated&quot;) AndAlso&#xA;System.IO.Directory.GetFiles(RootImageFolder &amp; &quot;_generated&quot;).&#xA;Any(Function(f) {&quot;.png&quot;, &quot;.jpg&quot;, &quot;.jpeg&quot;, &quot;.bmp&quot;, &quot;.webp&quot;}.&#xA;Contains(System.IO.Path.GetExtension(f).ToLowerInvariant()))]" sap:VirtualizedContainerService.HintSize="452,304" sap2010:WorkflowViewState.IdRef="If_2">
                           <If.Then>
                             <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_37">
                               <sap:WorkflowViewStateService.ViewState>
@@ -604,7 +607,7 @@
                                         </ui:GetLastDownloadedFile.Body>
                                       </ui:GetLastDownloadedFile>
                                       <ui:CreateDirectory ContinueOnError="{x:Null}" Output="{x:Null}" DisplayName="Create Folder" sap:VirtualizedContainerService.HintSize="652,123" sap2010:WorkflowViewState.IdRef="CreateDirectory_1" Path="[RootImageFolder + &quot;_generated&quot;]" />
-                                      <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[Path.Combine(RootImageFolder + &quot;_generated&quot;, &quot;flow.jpg&quot;)]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="452,184" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[Directory.GetFiles(&quot;C:\Users\DELL\Downloads&quot;).Where(Function(f) Not f.EndsWith(&quot;.tmp&quot;) AndAlso Not f.EndsWith(&quot;.crdownload&quot;) AndAlso Not f.EndsWith(&quot;.ini&quot;)).OrderByDescending(Function(f) New FileInfo(f).LastWriteTime).First()]" />
+                                      <ui:MoveFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[Path.Combine(RootImageFolder + &quot;_generated&quot;, &quot;flow.jpg&quot;)]" DisplayName="Move File" sap:VirtualizedContainerService.HintSize="652,184" sap2010:WorkflowViewState.IdRef="MoveFile_1" Path="[Directory.GetFiles(&quot;C:\Users\DELL\Downloads&quot;).Where(Function(f) Not f.EndsWith(&quot;.tmp&quot;) AndAlso Not f.EndsWith(&quot;.crdownload&quot;) AndAlso Not f.EndsWith(&quot;.ini&quot;)).OrderByDescending(Function(f) New FileInfo(f).LastWriteTime).First()]" />
                                     </Sequence>
                                   </ActivityAction>
                                 </uix:NApplicationCard.Body>
@@ -632,329 +635,514 @@
                             </Sequence>
                           </If.Else>
                         </If>
-                        <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="756,3111" sap2010:WorkflowViewState.IdRef="RetryScope_1">
-                          <ui:RetryScope.ActivityBody>
-                            <ActivityAction>
-                              <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="720,2913" sap2010:WorkflowViewState.IdRef="Sequence_47">
-                                <sap:WorkflowViewStateService.ViewState>
-                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                  </scg:Dictionary>
-                                </sap:WorkflowViewStateService.ViewState>
-                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'DIV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,194" sap2010:WorkflowViewState.IdRef="NClick_58" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                  <uix:NClick.Target>
-                                    <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/684" ContentHash="d7lgdq7wrECn4td2EMKbFg" DesignTimeRectangle="24, 111, 1334, 601" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="26f5c6ee-5798-41a5-8119-3bf1e930c3de" InformativeScreenshot="7ef4174d30825bb0c37ba0acaeb50579.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/NMo-3m_JukCQq7k-UX70YQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                  </uix:NClick.Target>
-                                </uix:NClick>
-                                <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="686,382" sap2010:WorkflowViewState.IdRef="TryCatch_4">
-                                  <TryCatch.Try>
-                                    <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                        <uix:NCheckState DisplayName="Check App State 'BUTTON'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,57" sap2010:WorkflowViewState.IdRef="NCheckState_5" Mode="WindowNotActive" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NCheckState.IfExists>
+                            <Sequence DisplayName="Window not in foreground" sap:VirtualizedContainerService.HintSize="790,2945" sap2010:WorkflowViewState.IdRef="Sequence_53">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope for ai studio" sap:VirtualizedContainerService.HintSize="756,2885" sap2010:WorkflowViewState.IdRef="RetryScope_1">
+                                <ui:RetryScope.ActivityBody>
+                                  <ActivityAction>
+                                    <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="754,2687" sap2010:WorkflowViewState.IdRef="Sequence_47">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.IfOpenedByAppBrowser]" DisplayName="Chrome Ai_Studio" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" ScopeGuid="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V2">
-                                        <uix:NApplicationCard.Body>
-                                          <ActivityAction x:TypeArguments="x:Object">
-                                            <ActivityAction.Argument>
-                                              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
-                                            </ActivityAction.Argument>
-                                            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,4027" sap2010:WorkflowViewState.IdRef="Sequence_15">
-                                              <sap:WorkflowViewStateService.ViewState>
-                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                </scg:Dictionary>
-                                              </sap:WorkflowViewStateService.ViewState>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="5" DisplayName="click structured output button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_24" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="E4ca88NWQ0uogWFTg9dfPw" DesignTimeRectangle="1313, 466, 15, 15" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;ms-app&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;ms-prompt-renderer&amp;gt;ms-chunk-editor&amp;gt;ms-right-side-panel&amp;gt;div&amp;gt;div&amp;gt;ms-run-settings&amp;gt;div&amp;gt;div&amp;gt;ms-prompt-run-settings-switcher&amp;gt;ms-prompt-run-settings&amp;gt;div&amp;gt;ms-run-settings-slide-toggle&amp;gt;div&amp;gt;div&amp;gt;mat-slide-toggle&amp;gt;div&amp;gt;button&amp;gt;span&amp;gt;span&amp;gt;span' idx='3' tag='SPAN' /&gt;" Guid="6387fd64-6bbc-4193-8b61-4936b825e430" InformativeScreenshot="0UMlp9doEKk-zHXxh7s1PuQ" Reference="uSP627keFEKD5Z4-_pU8EQ/kKOc7k0ETk6XsTElMrjIPA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click to code editor" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_45" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="v_mRkbsTz0ioahum56Uhpg" DesignTimeRectangle="341, 259, 118, 32" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='tab' tag='BUTTON' /&gt;" Guid="b42cae2e-3f41-4a7a-80cd-d18bd9f20882" InformativeScreenshot="e719cf618309d5adaddfee9f8c305097.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ZVeIK7Km9EiBgDcV5QCkPg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'TEXTAREA(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_54" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="2RKR_H6PHEKSRR1VbNAE5w" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="5f513211-a1b6-4f76-bbcd-e6492401be82" InformativeScreenshot="13c50f09ae184a0870b190eaa3c9e584.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/XFWJXQKD6k2Oyro4IVImYA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_2" Text="&#xA;{&#xA;  &quot;type&quot;: &quot;object&quot;,&#xA;  &quot;properties&quot;: {&#xA;    &quot;categories&quot;: {&#xA;      &quot;type&quot;: &quot;array&quot;,&#xA;      &quot;description&quot;: &quot;Menu sections or categories&quot;,&#xA;      &quot;items&quot;: {&#xA;        &quot;type&quot;: &quot;object&quot;,&#xA;        &quot;properties&quot;: {&#xA;          &quot;name&quot;: {&#xA;            &quot;type&quot;: &quot;string&quot;,&#xA;            &quot;description&quot;: &quot;Section or category name&quot;&#xA;          },&#xA;          &quot;items&quot;: {&#xA;            &quot;type&quot;: &quot;array&quot;,&#xA;            &quot;items&quot;: {&#xA;              &quot;type&quot;: &quot;object&quot;,&#xA;              &quot;properties&quot;: {&#xA;                &quot;name&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dish or item name&quot;&#xA;                },&#xA;                &quot;description&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Item description, or empty string if none is listed&quot;&#xA;                },&#xA;                &quot;price&quot;: {&#xA;                  &quot;type&quot;: &quot;number&quot;,&#xA;                  &quot;description&quot;: &quot;Base or default price of the item&quot;&#xA;                },&#xA;                &quot;type&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dietary or item type (e.g., veg, non-veg, none). Default to 'none' if unspecified.&quot;&#xA;                },&#xA;                &quot;image&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Always return an empty string ''&quot;&#xA;                },&#xA;                &quot;available&quot;: {&#xA;                  &quot;type&quot;: &quot;boolean&quot;,&#xA;                  &quot;description&quot;: &quot;Always true unless explicitly marked unavailable/sold out&quot;&#xA;                },&#xA;                &quot;options&quot;: {&#xA;                  &quot;type&quot;: &quot;array&quot;,&#xA;                  &quot;description&quot;: &quot;Size, portion, or add-on groups. Return an empty array [] if the item has only a single price.&quot;,&#xA;                  &quot;items&quot;: {&#xA;                    &quot;type&quot;: &quot;object&quot;,&#xA;                    &quot;properties&quot;: {&#xA;                      &quot;name&quot;: {&#xA;                        &quot;type&quot;: &quot;string&quot;,&#xA;                        &quot;description&quot;: &quot;Option group name, e.g., Portion or Size&quot;&#xA;                      },&#xA;                      &quot;required&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;multiple&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;choices&quot;: {&#xA;                        &quot;type&quot;: &quot;array&quot;,&#xA;                        &quot;items&quot;: {&#xA;                          &quot;type&quot;: &quot;object&quot;,&#xA;                          &quot;properties&quot;: {&#xA;                            &quot;name&quot;: {&#xA;                              &quot;type&quot;: &quot;string&quot;,&#xA;                              &quot;description&quot;: &quot;Choice name, e.g., Half or Full&quot;&#xA;                            },&#xA;                            &quot;price&quot;: {&#xA;                              &quot;type&quot;: &quot;number&quot;&#xA;                            },&#xA;                            &quot;default&quot;: {&#xA;                              &quot;type&quot;: &quot;boolean&quot;,&#xA;                              &quot;description&quot;: &quot;True if this is the default choice&quot;&#xA;                            }&#xA;                          },&#xA;                          &quot;required&quot;: [&quot;name&quot;, &quot;price&quot;]&#xA;                        }&#xA;                      }&#xA;                    },&#xA;                    &quot;required&quot;: [&quot;name&quot;, &quot;required&quot;, &quot;multiple&quot;, &quot;choices&quot;]&#xA;                  }&#xA;                }&#xA;              },&#xA;              &quot;required&quot;: [&quot;name&quot;, &quot;description&quot;, &quot;price&quot;, &quot;type&quot;, &quot;image&quot;, &quot;available&quot;, &quot;options&quot;]&#xA;            }&#xA;          }&#xA;        },&#xA;        &quot;required&quot;: [&quot;name&quot;, &quot;items&quot;]&#xA;      }&#xA;    }&#xA;  },&#xA;  &quot;required&quot;: [&quot;categories&quot;]&#xA;}&#xA;" />
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts adding structure" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,380" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
-                                                <uix:NKeyboardShortcuts.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="O_ll-soDykulDMazWLeUkQ" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d45d60da-8ce1-4cd9-bd97-0cafa9e7f592" InformativeScreenshot="e3281d163d0285f49a69938a3d88ebd0.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/CV5PzO6DW02BSN94uSMDSw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NKeyboardShortcuts.Target>
-                                              </uix:NKeyboardShortcuts>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Save'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_26" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="351EUuL77kSoAto-bhjj2Q" DesignTimeRectangle="982, 617, 59, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ms-button-primary' parentid='mat-mdc-dialog-0' tag='BUTTON' /&gt;" Guid="f26d06cc-03b3-4695-8fcd-61ba27796810" InformativeScreenshot="0QXMu6YxYuk2B3b-G-urpeQ" Reference="uSP627keFEKD5Z4-_pU8EQ/eLnfq2VfmUKaYJBmcVWwDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="15" DisplayName="Click file upload 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_18" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="aIIHcvH2X0u9Sl-t_3rCSA" DesignTimeRectangle="260, 676, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='add_circle' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='add_circle' /&gt;" Guid="ed3e6d73-9de3-42f1-b3d5-22787575dbad" InformativeScreenshot="06C-6EHilnk-7w0jWVo-9ug" Reference="uSP627keFEKD5Z4-_pU8EQ/EGSjA8I-Kk63hdcfQYUmyw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
-                                                    <uix:TargetAnchorable.Anchors>
-                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                        <uix:Target DesignTimeRectangle="253, 669, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Insert images, videos, audio, or files' tag='BUTTON' type='' class='mat-mdc-menu-trigger mat-mdc-tooltip-trigger ms-button-filter-chip ng-star-inserted' aaname='add_circle' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='add_circle' /&gt;" Guid="3a67e28e-3e6d-4a2d-92d0-60dd25ec7790" SearchSteps="FuzzySelector" />
-                                                      </scg:List>
-                                                    </uix:TargetAnchorable.Anchors>
-                                                  </uix:TargetAnchorable>
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click upload file button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_19" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="-bAWJgXljEiPxuelo8bipQ" DesignTimeRectangle="292, 508, 80, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Upload files' tag='SPAN' /&gt;" Guid="f2a7637f-a963-4fcc-945b-04b935a4374a" InformativeScreenshot="0GEEmKpdZ0USADs0ksLYngA" Reference="uSP627keFEKD5Z4-_pU8EQ/3NGzsSGpfEK8DB6PkJBFHg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'All locations(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,297" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RootImageFolder+&quot;_generated&quot;)]" Version="V5">
-                                                <uix:NTypeInto.Target>
-                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/6b30ecee-7bd0-83ec-b786-1fbd9f51e187" ContentHash="TWeAndbTgEG4ucE549ryww" DesignTimeRectangle="152, 41, 35, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Loading' cls='msctls_progress32' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' title='Address: D:\ui_path_temp_photo\Weavers Inn' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Address: D:\ui_path_temp_photo\Weavers Inn' role='tool bar' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='All locations' role='split button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="5b95d9f4-a9cb-4842-85d5-d9ac7c52c7b4" InformativeScreenshot="8c0d905cfa4c573746fc20e3d87a8ccb.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/a3ddiUIpyEy9RYnNrg43EQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NTypeInto.Target>
-                                                <uix:NTypeInto.VerifyOptions>
-                                                  <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
-                                                    <uix:VerifyExecutionTypeIntoOptions.Retry>
-                                                      <InArgument x:TypeArguments="x:Boolean" />
-                                                    </uix:VerifyExecutionTypeIntoOptions.Retry>
-                                                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
-                                                      <InArgument x:TypeArguments="x:Double" />
-                                                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
-                                                  </uix:VerifyExecutionTypeIntoOptions>
-                                                </uix:NTypeInto.VerifyOptions>
-                                              </uix:NTypeInto>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'flow.jpg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_22" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="CT_G9KHuIEG8UeKzRNqkRA" DesignTimeRectangle="182, 123, 105, 116" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Items View' cls='DirectUIHWND' /&gt;&lt;ctrl name='Items View' role='list' /&gt;&lt;ctrl automationid='0' /&gt;" Guid="148c1e04-e72b-480a-9c5c-34eb4ee5fcfc" InformativeScreenshot="e3019b06e1ea1444e8085a726db5e0b9.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/5xqIgt5qSUORHefkZO6W9Q" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="8" DisplayName="Click '&amp;Open'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_23" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
-                                                <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="fL285JoO7EKW-rZo85HP1A" DesignTimeRectangle="451, 459, 88, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" Guid="7ad39d25-eb14-450b-a672-28692f53ef8d" InformativeScreenshot="26cec4bb0cabc9ef9ea09201aa1abf15.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kct1B0pWwkqVOemmjlgNtw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NClick.Target>
-                                              </uix:NClick>
-                                              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_1" Text="Extract ALL visible and reliably identifiable restaurant menu categories, items, descriptions, prices, food types, variations, and option groups from the uploaded image. Carefully inspect the entire image to ensure no readable item is missed. Preserve original names and spelling exactly. Verify every item and price visually. Never guess, invent, duplicate, or omit information that can be reliably extracted. Exclude unreadable names and items with unreadable or zero prices. Include only printed descriptions. Represent genuine variations as option groups and calculate base prices using default choices only. Perform a final visual cross-check. Follow the provided JSON schema strictly and return ONLY the structured JSON output, without explanations, reasoning, thinking, commentary, Markdown, or code fences. Important:- If there are no menu item then add one common nepali item with price." />
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="writing Prompt" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,401" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Enter)][u(ctrl)][u(hk)]" Version="V5">
-                                                <uix:NKeyboardShortcuts.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="vOoPZB4N0EGElXXfWLfNeg" DesignTimeRectangle="253, 623, 796, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="1057e617-2f21-4ea2-a13d-60d15e04cbac" InformativeScreenshot="e3af96340eac33addf3c5949008c703c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_5HroIguk0Sj__ghgBOfjw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                                </uix:NKeyboardShortcuts.Target>
-                                              </uix:NKeyboardShortcuts>
-                                              <uix:NCheckState DisplayName="Check App State 'thumb_up'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Timeout="180" Version="V5">
-                                                <uix:NCheckState.IfExists>
-                                                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_39">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                  </Sequence>
-                                                </uix:NCheckState.IfExists>
-                                                <uix:NCheckState.IfNotExists>
-                                                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_40">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                  </Sequence>
-                                                </uix:NCheckState.IfNotExists>
-                                                <uix:NCheckState.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="EIrghEHg90uXTlKUsORJkw" DesignTimeRectangle="419, 492, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='thumb_up' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='thumb_up' /&gt;" Guid="a9a49caf-4812-4963-bb2a-e970d8e9503e" InformativeScreenshot="4ab88d72ec858550ab2c403ddc82a095.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/eF8Y6ZB8tkaSud5Xz3yEsA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
-                                                    <uix:TargetAnchorable.Anchors>
-                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                        <uix:Target DesignTimeRectangle="412, 485, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger response-feedback-button ms-button-borderless ms-button-icon ng-star-inserted' aaname='thumb_up' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='thumb_up' /&gt;" Guid="1f8e21dc-2155-464a-908d-52f9310a2e5b" SearchSteps="FuzzySelector" />
-                                                      </scg:List>
-                                                    </uix:TargetAnchorable.Anchors>
-                                                  </uix:TargetAnchorable>
-                                                </uix:NCheckState.Target>
-                                              </uix:NCheckState>
-                                              <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
-                                                <ui:CommentOut.Body>
-                                                  <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,296" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'DIV'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="720,194" sap2010:WorkflowViewState.IdRef="NClick_58" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                        <uix:NClick.Target>
+                                          <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/684" ContentHash="d7lgdq7wrECn4td2EMKbFg" DesignTimeRectangle="24, 111, 1334, 601" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div' idx='2' isleaf='1' tag='DIV' /&gt;" Guid="26f5c6ee-5798-41a5-8119-3bf1e930c3de" InformativeScreenshot="7ef4174d30825bb0c37ba0acaeb50579.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/NMo-3m_JukCQq7k-UX70YQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                        </uix:NClick.Target>
+                                      </uix:NClick>
+                                      <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="720,382" sap2010:WorkflowViewState.IdRef="TryCatch_4">
+                                        <TryCatch.Try>
+                                          <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_41">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.IfOpenedByAppBrowser]" DisplayName="Chrome Ai_Studio" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" ScopeGuid="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V2">
+                                              <uix:NApplicationCard.Body>
+                                                <ActivityAction x:TypeArguments="x:Object">
+                                                  <ActivityAction.Argument>
+                                                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                                                  </ActivityAction.Argument>
+                                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,4027" sap2010:WorkflowViewState.IdRef="Sequence_15">
                                                     <sap:WorkflowViewStateService.ViewState>
                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
-                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="180" DisplayName="Click 'svg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,236" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="5" DisplayName="click structured output button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_24" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
                                                       <uix:NClick.Target>
-                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="ayCMAhJACUSb7BDjdtJmpg" DesignTimeRectangle="297, 491, 20, 20" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' parentname='rerun-button' tag='svg' /&gt;" Guid="e19f14b6-e86f-4254-9ca4-0cf5b506c259" InformativeScreenshot="a703a891127663654a8586776765f77d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/FzaxnTK_nku8ZVJoHUEbHA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="E4ca88NWQ0uogWFTg9dfPw" DesignTimeRectangle="1313, 466, 15, 15" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;ms-app&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;ms-prompt-renderer&amp;gt;ms-chunk-editor&amp;gt;ms-right-side-panel&amp;gt;div&amp;gt;div&amp;gt;ms-run-settings&amp;gt;div&amp;gt;div&amp;gt;ms-prompt-run-settings-switcher&amp;gt;ms-prompt-run-settings&amp;gt;div&amp;gt;ms-run-settings-slide-toggle&amp;gt;div&amp;gt;div&amp;gt;mat-slide-toggle&amp;gt;div&amp;gt;button&amp;gt;span&amp;gt;span&amp;gt;span' idx='3' tag='SPAN' /&gt;" Guid="6387fd64-6bbc-4193-8b61-4936b825e430" InformativeScreenshot="0UMlp9doEKk-zHXxh7s1PuQ" Reference="uSP627keFEKD5Z4-_pU8EQ/kKOc7k0ETk6XsTElMrjIPA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                       </uix:NClick.Target>
                                                     </uix:NClick>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click to code editor" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_45" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="v_mRkbsTz0ioahum56Uhpg" DesignTimeRectangle="341, 259, 118, 32" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='tab' tag='BUTTON' /&gt;" Guid="b42cae2e-3f41-4a7a-80cd-d18bd9f20882" InformativeScreenshot="e719cf618309d5adaddfee9f8c305097.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/ZVeIK7Km9EiBgDcV5QCkPg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'TEXTAREA(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_54" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="2RKR_H6PHEKSRR1VbNAE5w" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="5f513211-a1b6-4f76-bbcd-e6492401be82" InformativeScreenshot="13c50f09ae184a0870b190eaa3c9e584.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/XFWJXQKD6k2Oyro4IVImYA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_2" Text="&#xA;{&#xA;  &quot;type&quot;: &quot;object&quot;,&#xA;  &quot;properties&quot;: {&#xA;    &quot;categories&quot;: {&#xA;      &quot;type&quot;: &quot;array&quot;,&#xA;      &quot;description&quot;: &quot;Menu sections or categories&quot;,&#xA;      &quot;items&quot;: {&#xA;        &quot;type&quot;: &quot;object&quot;,&#xA;        &quot;properties&quot;: {&#xA;          &quot;name&quot;: {&#xA;            &quot;type&quot;: &quot;string&quot;,&#xA;            &quot;description&quot;: &quot;Section or category name&quot;&#xA;          },&#xA;          &quot;items&quot;: {&#xA;            &quot;type&quot;: &quot;array&quot;,&#xA;            &quot;items&quot;: {&#xA;              &quot;type&quot;: &quot;object&quot;,&#xA;              &quot;properties&quot;: {&#xA;                &quot;name&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dish or item name&quot;&#xA;                },&#xA;                &quot;description&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Item description, or empty string if none is listed&quot;&#xA;                },&#xA;                &quot;price&quot;: {&#xA;                  &quot;type&quot;: &quot;number&quot;,&#xA;                  &quot;description&quot;: &quot;Base or default price of the item&quot;&#xA;                },&#xA;                &quot;type&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Dietary or item type (e.g., veg, non-veg, none). Default to 'none' if unspecified.&quot;&#xA;                },&#xA;                &quot;image&quot;: {&#xA;                  &quot;type&quot;: &quot;string&quot;,&#xA;                  &quot;description&quot;: &quot;Always return an empty string ''&quot;&#xA;                },&#xA;                &quot;available&quot;: {&#xA;                  &quot;type&quot;: &quot;boolean&quot;,&#xA;                  &quot;description&quot;: &quot;Always true unless explicitly marked unavailable/sold out&quot;&#xA;                },&#xA;                &quot;options&quot;: {&#xA;                  &quot;type&quot;: &quot;array&quot;,&#xA;                  &quot;description&quot;: &quot;Size, portion, or add-on groups. Return an empty array [] if the item has only a single price.&quot;,&#xA;                  &quot;items&quot;: {&#xA;                    &quot;type&quot;: &quot;object&quot;,&#xA;                    &quot;properties&quot;: {&#xA;                      &quot;name&quot;: {&#xA;                        &quot;type&quot;: &quot;string&quot;,&#xA;                        &quot;description&quot;: &quot;Option group name, e.g., Portion or Size&quot;&#xA;                      },&#xA;                      &quot;required&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;multiple&quot;: {&#xA;                        &quot;type&quot;: &quot;boolean&quot;&#xA;                      },&#xA;                      &quot;choices&quot;: {&#xA;                        &quot;type&quot;: &quot;array&quot;,&#xA;                        &quot;items&quot;: {&#xA;                          &quot;type&quot;: &quot;object&quot;,&#xA;                          &quot;properties&quot;: {&#xA;                            &quot;name&quot;: {&#xA;                              &quot;type&quot;: &quot;string&quot;,&#xA;                              &quot;description&quot;: &quot;Choice name, e.g., Half or Full&quot;&#xA;                            },&#xA;                            &quot;price&quot;: {&#xA;                              &quot;type&quot;: &quot;number&quot;&#xA;                            },&#xA;                            &quot;default&quot;: {&#xA;                              &quot;type&quot;: &quot;boolean&quot;,&#xA;                              &quot;description&quot;: &quot;True if this is the default choice&quot;&#xA;                            }&#xA;                          },&#xA;                          &quot;required&quot;: [&quot;name&quot;, &quot;price&quot;]&#xA;                        }&#xA;                      }&#xA;                    },&#xA;                    &quot;required&quot;: [&quot;name&quot;, &quot;required&quot;, &quot;multiple&quot;, &quot;choices&quot;]&#xA;                  }&#xA;                }&#xA;              },&#xA;              &quot;required&quot;: [&quot;name&quot;, &quot;description&quot;, &quot;price&quot;, &quot;type&quot;, &quot;image&quot;, &quot;available&quot;, &quot;options&quot;]&#xA;            }&#xA;          }&#xA;        },&#xA;        &quot;required&quot;: [&quot;name&quot;, &quot;items&quot;]&#xA;      }&#xA;    }&#xA;  },&#xA;  &quot;required&quot;: [&quot;categories&quot;]&#xA;}&#xA;" />
+                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts adding structure" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,380" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                                                      <uix:NKeyboardShortcuts.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="O_ll-soDykulDMazWLeUkQ" DesignTimeRectangle="342, 308, 698, 252" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d45d60da-8ce1-4cd9-bd97-0cafa9e7f592" InformativeScreenshot="e3281d163d0285f49a69938a3d88ebd0.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/CV5PzO6DW02BSN94uSMDSw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NKeyboardShortcuts.Target>
+                                                    </uix:NKeyboardShortcuts>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Save'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_26" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="351EUuL77kSoAto-bhjj2Q" DesignTimeRectangle="982, 617, 59, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ms-button-primary' parentid='mat-mdc-dialog-0' tag='BUTTON' /&gt;" Guid="f26d06cc-03b3-4695-8fcd-61ba27796810" InformativeScreenshot="0QXMu6YxYuk2B3b-G-urpeQ" Reference="uSP627keFEKD5Z4-_pU8EQ/eLnfq2VfmUKaYJBmcVWwDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="15" DisplayName="Click file upload 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_18" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="aIIHcvH2X0u9Sl-t_3rCSA" DesignTimeRectangle="260, 676, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='add_circle' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='add_circle' /&gt;" Guid="ed3e6d73-9de3-42f1-b3d5-22787575dbad" InformativeScreenshot="06C-6EHilnk-7w0jWVo-9ug" Reference="uSP627keFEKD5Z4-_pU8EQ/EGSjA8I-Kk63hdcfQYUmyw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                          <uix:TargetAnchorable.Anchors>
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                              <uix:Target DesignTimeRectangle="253, 669, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Insert images, videos, audio, or files' tag='BUTTON' type='' class='mat-mdc-menu-trigger mat-mdc-tooltip-trigger ms-button-filter-chip ng-star-inserted' aaname='add_circle' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='add_circle' /&gt;" Guid="3a67e28e-3e6d-4a2d-92d0-60dd25ec7790" SearchSteps="FuzzySelector" />
+                                                            </scg:List>
+                                                          </uix:TargetAnchorable.Anchors>
+                                                        </uix:TargetAnchorable>
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click upload file button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_19" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="-bAWJgXljEiPxuelo8bipQ" DesignTimeRectangle="292, 508, 80, 20" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Upload files' tag='SPAN' /&gt;" Guid="f2a7637f-a963-4fcc-945b-04b935a4374a" InformativeScreenshot="0GEEmKpdZ0USADs0ksLYngA" Reference="uSP627keFEKD5Z4-_pU8EQ/3NGzsSGpfEK8DB6PkJBFHg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'All locations(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,297" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RootImageFolder+&quot;_generated&quot;)]" Version="V5">
+                                                      <uix:NTypeInto.Target>
+                                                        <uix:TargetAnchorable BrowserURL="chatgpt.com/c/6b30ecee-7bd0-83ec-b786-1fbd9f51e187" ContentHash="TWeAndbTgEG4ucE549ryww" DesignTimeRectangle="152, 41, 35, 33" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Loading' cls='msctls_progress32' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' title='Address: D:\ui_path_temp_photo\Weavers Inn' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Address: D:\ui_path_temp_photo\Weavers Inn' role='tool bar' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='All locations' role='split button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="5b95d9f4-a9cb-4842-85d5-d9ac7c52c7b4" InformativeScreenshot="8c0d905cfa4c573746fc20e3d87a8ccb.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/a3ddiUIpyEy9RYnNrg43EQ" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NTypeInto.Target>
+                                                      <uix:NTypeInto.VerifyOptions>
+                                                        <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                                          <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                            <InArgument x:TypeArguments="x:Boolean" />
+                                                          </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                            <InArgument x:TypeArguments="x:Double" />
+                                                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                        </uix:VerifyExecutionTypeIntoOptions>
+                                                      </uix:NTypeInto.VerifyOptions>
+                                                    </uix:NTypeInto>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'flow.jpg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_22" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="CT_G9KHuIEG8UeKzRNqkRA" DesignTimeRectangle="182, 123, 105, 116" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd ctrlid='1121' title='ShellView' /&gt;&lt;wnd aaname='Items View' cls='DirectUIHWND' /&gt;&lt;ctrl name='Items View' role='list' /&gt;&lt;ctrl automationid='0' /&gt;" Guid="148c1e04-e72b-480a-9c5c-34eb4ee5fcfc" InformativeScreenshot="e3019b06e1ea1444e8085a726db5e0b9.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/5xqIgt5qSUORHefkZO6W9Q" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="8" DisplayName="Click '&amp;Open'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_23" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="chatgpt.com" ContentHash="fL285JoO7EKW-rZo85HP1A" DesignTimeRectangle="451, 459, 88, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" Guid="7ad39d25-eb14-450b-a672-28692f53ef8d" InformativeScreenshot="26cec4bb0cabc9ef9ea09201aa1abf15.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kct1B0pWwkqVOemmjlgNtw" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Open' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="652,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_1" Text="Extract ALL visible and reliably identifiable restaurant menu categories, items, descriptions, prices, food types, variations, and option groups from the uploaded image. Carefully inspect the entire image to ensure no readable item is missed. Preserve original names and spelling exactly. Verify every item and price visually. Never guess, invent, duplicate, or omit information that can be reliably extracted. Exclude unreadable names and items with unreadable or zero prices. Include only printed descriptions. Represent genuine variations as option groups and calculate base prices using default choices only. Perform a final visual cross-check. Follow the provided JSON schema strictly and return ONLY the structured JSON output, without explanations, reasoning, thinking, commentary, Markdown, or code fences. Important:- If there are no menu item then add one common nepali item with price." />
+                                                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="writing Prompt" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,401" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)][d(hk)][d(ctrl)][k(Enter)][u(ctrl)][u(hk)]" Version="V5">
+                                                      <uix:NKeyboardShortcuts.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="vOoPZB4N0EGElXXfWLfNeg" DesignTimeRectangle="253, 623, 796, 32" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="1057e617-2f21-4ea2-a13d-60d15e04cbac" InformativeScreenshot="e3af96340eac33addf3c5949008c703c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/_5HroIguk0Sj__ghgBOfjw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                      </uix:NKeyboardShortcuts.Target>
+                                                    </uix:NKeyboardShortcuts>
+                                                    <uix:NCheckState DisplayName="Check App State 'thumb_up'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Timeout="180" Version="V5">
+                                                      <uix:NCheckState.IfExists>
+                                                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_39">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </Sequence>
+                                                      </uix:NCheckState.IfExists>
+                                                      <uix:NCheckState.IfNotExists>
+                                                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_40">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </Sequence>
+                                                      </uix:NCheckState.IfNotExists>
+                                                      <uix:NCheckState.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="EIrghEHg90uXTlKUsORJkw" DesignTimeRectangle="419, 492, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='thumb_up' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='thumb_up' /&gt;" Guid="a9a49caf-4812-4963-bb2a-e970d8e9503e" InformativeScreenshot="4ab88d72ec858550ab2c403ddc82a095.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/eF8Y6ZB8tkaSud5Xz3yEsA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                          <uix:TargetAnchorable.Anchors>
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                              <uix:Target DesignTimeRectangle="412, 485, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Good response' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger response-feedback-button ms-button-borderless ms-button-icon ng-star-inserted' aaname='thumb_up' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='thumb_up' /&gt;" Guid="1f8e21dc-2155-464a-908d-52f9310a2e5b" SearchSteps="FuzzySelector" />
+                                                            </scg:List>
+                                                          </uix:TargetAnchorable.Anchors>
+                                                        </uix:TargetAnchorable>
+                                                      </uix:NCheckState.Target>
+                                                    </uix:NCheckState>
+                                                    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                                                      <ui:CommentOut.Body>
+                                                        <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,296" sap2010:WorkflowViewState.IdRef="Sequence_26">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                          <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayAfter="180" DisplayName="Click 'svg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,236" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                            <uix:NClick.Target>
+                                                              <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="ayCMAhJACUSb7BDjdtJmpg" DesignTimeRectangle="297, 491, 20, 20" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' parentname='rerun-button' tag='svg' /&gt;" Guid="e19f14b6-e86f-4254-9ca4-0cf5b506c259" InformativeScreenshot="a703a891127663654a8586776765f77d.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/FzaxnTK_nku8ZVJoHUEbHA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                                            </uix:NClick.Target>
+                                                          </uix:NClick>
+                                                        </Sequence>
+                                                      </ui:CommentOut.Body>
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                    </ui:CommentOut>
+                                                    <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="10" DisplayName="Click 'content_copy'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="q-t7j3UTJECDFU21fdRxog" DesignTimeRectangle="969, 182, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='content_copy' parentid='mat-expansion-panel-header-0' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='content_copy' /&gt;" Guid="10cfdf99-b634-4350-b1f1-5806599ab07c" InformativeScreenshot="e38f9457b58c93ae970989cf35be1049.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/7LT2x8yLt0-9QuVDaLRtaw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                                          <uix:TargetAnchorable.Anchors>
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                              <uix:Target DesignTimeRectangle="962, 175, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Copy code to clipboard' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger ms-button-borderless ms-button-icon ng-star-inserted' aaname='content_copy' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='content_copy' /&gt;" Guid="a19e36db-abd6-425f-b274-20a838f157ee" SearchSteps="FuzzySelector" />
+                                                            </scg:List>
+                                                          </uix:TargetAnchorable.Anchors>
+                                                        </uix:TargetAnchorable>
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                    <ui:GetFromClipboard TimeoutMS="{x:Null}" DisplayName="Get From Clipboard" sap:VirtualizedContainerService.HintSize="652,48" sap2010:WorkflowViewState.IdRef="GetFromClipboard_1">
+                                                      <ui:GetFromClipboard.Result>
+                                                        <OutArgument x:TypeArguments="x:String">[JsonOutput]</OutArgument>
+                                                      </ui:GetFromClipboard.Result>
+                                                    </ui:GetFromClipboard>
                                                   </Sequence>
-                                                </ui:CommentOut.Body>
+                                                </ActivityAction>
+                                              </uix:NApplicationCard.Body>
+                                              <uix:NApplicationCard.OCREngine>
+                                                <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                                                  <ActivityFunc.Argument>
+                                                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                                                  </ActivityFunc.Argument>
+                                                </ActivityFunc>
+                                              </uix:NApplicationCard.OCREngine>
+                                              <uix:NApplicationCard.TargetApp>
+                                                <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="flzoONJ9C0Cy1tzeMLYr1Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAXCSURBVFhH7Zd5TJN3HMYBnQfixGg8Mo96RB2XbTmsAloEnBCdiBdCi/XCY8R1KsjU0BcZfSlXEQeCgK0HmyiHnG3pHMTFDecM7vCcEdwyBYMDRyiUvuVZXhAnL3dcsv3hkzz/vp/nfb6/431NTN7qf68yEXuYeuuaESXBEvP8CMnErHTJtHStZN6JuxKb+OcStqxFwiaNEi6JPm0fjY8dY8BmPrp/aQV8E42w2kQdCDPVdowoEmNsDolJZ7PASv0WC+Q1sI35C2zSAI60HRwpBjSXhIKJ6V1lQpGJRgDapppAmJXuwMjCA3j3YhymKHMwO+UHWCU8gZ2sGWySAoccXADaDiT4TFx3aQQ+XXATtRCm6i0YVroTIwtCMC47AVMV+ZiTXAWr+FoslLWALTX2gPRnbhQIJrK76Np7C1B48GWAvM4ACU9hJ9MNuQF7KXyYyH9UJmK/gjNGMKJwP8ZeisHkM9mYdfI63pf/DtuYpiGtAY4Ut5jI7tIICGYAugUz1Ta8U7QPY3KPYeJ5BWac+hrzku7DJq6+cwzR1EAhGgeunlZvATRCmKpEGF6yB6MvH4blhaSOdTAr5QYWyB/DJrahMwTdBEmvh/bXR9IB5sthyUT1LrVQ3CPAy3XQOQYxLHIjMSErA+9llmJOyk1YJT6CXXw92LFN4MhawIluA4c0gEsaEwcP7lK5iNUjQFcL6q0YXrIbowtCMS5HhqlZGZh7phB26VfhlFqFxcn3sSTpN/Dkz5Q8eQOL+ejBSyOo6BGgo4VADFdtg7lqLyYXh8CqKAKuhQn4sCAV/peVEOVdUoryVW8A7lJnC43MEMM0QowpC8T0KyLwKnZg87VdCPt+L+Q3gysUVeJ/Afy66O2oFtR0wc3KBBjzVQBmVfjjg+/8EHJrI07fXV+hrV7/6lT7tciGX6earmjUjIdOaw69ZiT0JaOqDbkWEihYQ1wLtMpFlvSuMFULakZpAzCz3B/elRsR+cs6ZVG1zyuw4lwYv/iioLwy3x0PimxRq5qGFxpLtGjMoS8dDUOuBdoyJlQjhjXEy2gA7Uy+xhafLCw/lnEKaWfDUXBBhMo8dzwstsaz0qloUo1Da7EF2i6+C0PaRBgiZzZAzH7zUfHJBpZnXJ1iVfwj+CVWYU9yGSTpp5F2JhzF2QLczHdFTdE8/Fk8Cbq88dCfHw9D0hRQR2eDCrLNZz5v0OKRYDmSbQonUg9etA5LZQ1YEfsH1if+3BGCbkJ5LhRXstfiTp4DavNYaPpyMvTpk2Agp4PaPx/UloWAD29oLdCHCX2Pc6XtoG0vNcJeSmER2QoX2YuOEHQT4pQCJGTGIe9cEG584YHHWdZozJyJ1vgZaDsyF9Qua1Cb7EGt5omYjF71EizhSNHAPNu5ZDscyM4QdBOr4h5h+/FvQKQocTb9EK5mrMPDk4tRH28NXfh86IOtQQk4MKxxgmHlkoHvhL7A3UJI2+EgNWAJ2QxP2VNsjqtCqDwXaYkktAnbcJf0RN0RJ+iC2WgTckH5OoLyWgyjh7OYyesmjhRVTFhfpsfBI1uwnKzHBvIOPokuxedRx6EignH7kA9q9y5Ds5AHve8iGLx5MHg6A578vrcjl4SICenPHQGkrXCLeo4NkfcgJrQ4cSQFpQcO4vYuP9QJVqDZ1xV6L2dQns6g3F1qmMxuoq9OJqQvd47ACF5UCzyO1cNPcg8HPy1DijgVZUGhuBPgj7q13mj2dkObhyuo5S4wePD7/x6kPxiZoL7MjWqHo9QAl8hmeBG1CDz8E47uL4Fi9wlUCA7ggW8A6r29ofN0Q5v7MlDLXQe3+jlSKJkwpjvePsqIRZ+1gh/RiLVHa7An5DrIj3JwQRSLyg37ULN6ExpWeEHn7nZrwDdniv6J4EohpkfS00bCIcpI8CL1xNKIJsI7/CkhCLtNhO3TEsk7MgmVP0H86BNEPPFa59OycuXQDp23+i/0N+DFQD/FStItAAAAAElFTkSuQmCC" InformativeScreenshot="0q6c_j2obyU6ODnK7acpykQ" Reference="uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg" Selector="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" Url="https://aistudio.google.com/prompts/new_chat" Version="V3">
+                                                  <uix:TargetApp.SapInfo>
+                                                    <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                                                  </uix:TargetApp.SapInfo>
+                                                </uix:TargetApp>
+                                              </uix:NApplicationCard.TargetApp>
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </uix:NApplicationCard>
+                                          </Sequence>
+                                        </TryCatch.Try>
+                                        <TryCatch.Catches>
+                                          <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                                            <ActivityAction x:TypeArguments="s:Exception">
+                                              <ActivityAction.Argument>
+                                                <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                              </ActivityAction.Argument>
+                                              <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_42">
                                                 <sap:WorkflowViewStateService.ViewState>
                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                                   </scg:Dictionary>
                                                 </sap:WorkflowViewStateService.ViewState>
-                                              </ui:CommentOut>
-                                              <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DelayBefore="10" DisplayName="Click 'content_copy'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,245" sap2010:WorkflowViewState.IdRef="NClick_27" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8aee906-bbbe-4311-9aef-4b6a7f99e06c" Version="V5">
+                                                <ui:Return sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Return_1" />
+                                              </Sequence>
+                                            </ActivityAction>
+                                          </Catch>
+                                        </TryCatch.Catches>
+                                        <TryCatch.Finally>
+                                          <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </Sequence>
+                                        </TryCatch.Finally>
+                                      </TryCatch>
+                                      <Sequence DisplayName="saving json to the yummynepal" sap:VirtualizedContainerService.HintSize="720,2051" sap2010:WorkflowViewState.IdRef="Sequence_44">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Add from JSON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,194" sap2010:WorkflowViewState.IdRef="NClick_48" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cxseBqHPDU6HZy86WNYYtg" DesignTimeRectangle="590, 411, 153, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Add from JSON' tag='BUTTON' /&gt;" Guid="bcfe15db-220e-4967-a099-0796ab8e62d4" InformativeScreenshot="0283a57f363f503601f38a754a87ca87.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/nrYayqyxFEO_8rhaimuZeg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                          <uix:NMouseScroll.SearchedElement>
+                                            <uix:SearchedElement>
+                                              <uix:SearchedElement.InUiElement>
+                                                <InArgument x:TypeArguments="ui:UiElement" />
+                                              </uix:SearchedElement.InUiElement>
+                                              <uix:SearchedElement.OutUiElement>
+                                                <OutArgument x:TypeArguments="ui:UiElement" />
+                                              </uix:SearchedElement.OutUiElement>
+                                              <uix:SearchedElement.Target>
+                                                <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="aV-cLSt9gUynHKRRPugCTw" DesignTimeRectangle="813, 649, 68, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Cancel' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="9dfe3564-8cb8-4611-b49f-b334d5808b8c" InformativeScreenshot="5b70bb6e8afa9590c58c5989cc6a4f83.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kd9e_dqr7USuhBN1S_nb5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                              </uix:SearchedElement.Target>
+                                              <uix:SearchedElement.Timeout>
+                                                <InArgument x:TypeArguments="x:Double" />
+                                              </uix:SearchedElement.Timeout>
+                                            </uix:SearchedElement>
+                                          </uix:NMouseScroll.SearchedElement>
+                                        </uix:NMouseScroll>
+                                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'TEXTAREA(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                                          <uix:NKeyboardShortcuts.Target>
+                                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="suq3K_viBEymkw9D7N-D3Q" DesignTimeRectangle="371, 351, 625, 260" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d3c044f8-6b75-48bb-b585-e92946bb9527" InformativeScreenshot="984556ebaaa9e268b3b0e4f9eca3edae.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/KbCAiXq560iQ51ijv3IZuQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NKeyboardShortcuts.Target>
+                                        </uix:NKeyboardShortcuts>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Import menu'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,194" sap2010:WorkflowViewState.IdRef="NClick_49" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="p9o9nFg5bUKF1zMJE0CvOQ" DesignTimeRectangle="889, 649, 107, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Import menu' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="afcddede-e33b-4f2a-908b-254f4af7deb6" InformativeScreenshot="9a79f8771798f08703d30fc50a20aee1.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/rIKgxilfPkmzB1Llcx4d0A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <uix:NCheckState DisplayName="Check App State '15 item(s), 1 option gr…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="686,395" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Timeout="120" Version="V5">
+                                          <uix:NCheckState.IfExists>
+                                            <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </Sequence>
+                                          </uix:NCheckState.IfExists>
+                                          <uix:NCheckState.IfNotExists>
+                                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                            </Sequence>
+                                          </uix:NCheckState.IfNotExists>
+                                          <uix:NCheckState.Target>
+                                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="sY3fJ1XbOUy7gm5Kk2xXqQ" DesignTimeRectangle="384, 587, 16, 16" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p&amp;gt;svg' parentid='radix-_r_3_' tag='svg' /&gt;" Guid="2fe1fe53-09c2-4d22-9974-e6d0e93ec134" InformativeScreenshot="115c80c008ce0a4938a2cba21727238f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/G11606AXak-Z1_luhvc8UA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NCheckState.Target>
+                                        </uix:NCheckState>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Done'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="686,194" sap2010:WorkflowViewState.IdRef="NClick_50" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="nZhDJ9KoOk-KS-jR5C4D7w" DesignTimeRectangle="824, 649, 57, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="3958e9df-a6b4-4671-a4c0-2a5e395f08e0" InformativeScreenshot="7cac8322cc10c40033dcdcde2c3f8ffe.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/-TT2GLVAikuncGX6A0aBNg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="686,347" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+                                          <ui:CommentOut.Body>
+                                            <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,245" sap2010:WorkflowViewState.IdRef="Sequence_49">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ready for AI'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,185" sap2010:WorkflowViewState.IdRef="NClick_51" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
                                                 <uix:NClick.Target>
-                                                  <uix:TargetAnchorable BrowserURL="aistudio.google.com/prompts/new_chat" ContentHash="q-t7j3UTJECDFU21fdRxog" DesignTimeRectangle="969, 182, 18, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='content_copy' parentid='mat-expansion-panel-header-0' tag='SPAN' type='' class='material-symbols-outlined notranslate ms-button-icon-symbol ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='content_copy' /&gt;" Guid="10cfdf99-b634-4350-b1f1-5806599ab07c" InformativeScreenshot="e38f9457b58c93ae970989cf35be1049.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/7LT2x8yLt0-9QuVDaLRtaw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
-                                                    <uix:TargetAnchorable.Anchors>
-                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                        <uix:Target DesignTimeRectangle="962, 175, 32, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Copy code to clipboard' tag='BUTTON' type='' class='mat-mdc-tooltip-trigger ms-button-borderless ms-button-icon ng-star-inserted' aaname='content_copy' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='content_copy' /&gt;" Guid="a19e36db-abd6-425f-b274-20a838f157ee" SearchSteps="FuzzySelector" />
-                                                      </scg:List>
-                                                    </uix:TargetAnchorable.Anchors>
-                                                  </uix:TargetAnchorable>
+                                                  <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="wwTpBLS0lkiIehh4O2JV8Q" DesignTimeRectangle="865, 207, 93, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Ready for AI' tag='BUTTON' /&gt;" Guid="f51463a2-9938-49e0-9829-f8c9a92ddf19" InformativeScreenshot="d7edc667a13a050e6871b571a7a8077f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/I9ISkqxDT0mhbk9B6lNvDQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                                                 </uix:NClick.Target>
                                               </uix:NClick>
-                                              <ui:GetFromClipboard TimeoutMS="{x:Null}" DisplayName="Get From Clipboard" sap:VirtualizedContainerService.HintSize="652,48" sap2010:WorkflowViewState.IdRef="GetFromClipboard_1">
-                                                <ui:GetFromClipboard.Result>
-                                                  <OutArgument x:TypeArguments="x:String">[JsonOutput]</OutArgument>
-                                                </ui:GetFromClipboard.Result>
-                                              </ui:GetFromClipboard>
                                             </Sequence>
-                                          </ActivityAction>
-                                        </uix:NApplicationCard.Body>
-                                        <uix:NApplicationCard.OCREngine>
-                                          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
-                                            <ActivityFunc.Argument>
-                                              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
-                                            </ActivityFunc.Argument>
-                                          </ActivityFunc>
-                                        </uix:NApplicationCard.OCREngine>
-                                        <uix:NApplicationCard.TargetApp>
-                                          <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="flzoONJ9C0Cy1tzeMLYr1Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAXCSURBVFhH7Zd5TJN3HMYBnQfixGg8Mo96RB2XbTmsAloEnBCdiBdCi/XCY8R1KsjU0BcZfSlXEQeCgK0HmyiHnG3pHMTFDecM7vCcEdwyBYMDRyiUvuVZXhAnL3dcsv3hkzz/vp/nfb6/431NTN7qf68yEXuYeuuaESXBEvP8CMnErHTJtHStZN6JuxKb+OcStqxFwiaNEi6JPm0fjY8dY8BmPrp/aQV8E42w2kQdCDPVdowoEmNsDolJZ7PASv0WC+Q1sI35C2zSAI60HRwpBjSXhIKJ6V1lQpGJRgDapppAmJXuwMjCA3j3YhymKHMwO+UHWCU8gZ2sGWySAoccXADaDiT4TFx3aQQ+XXATtRCm6i0YVroTIwtCMC47AVMV+ZiTXAWr+FoslLWALTX2gPRnbhQIJrK76Np7C1B48GWAvM4ACU9hJ9MNuQF7KXyYyH9UJmK/gjNGMKJwP8ZeisHkM9mYdfI63pf/DtuYpiGtAY4Ut5jI7tIICGYAugUz1Ta8U7QPY3KPYeJ5BWac+hrzku7DJq6+cwzR1EAhGgeunlZvATRCmKpEGF6yB6MvH4blhaSOdTAr5QYWyB/DJrahMwTdBEmvh/bXR9IB5sthyUT1LrVQ3CPAy3XQOQYxLHIjMSErA+9llmJOyk1YJT6CXXw92LFN4MhawIluA4c0gEsaEwcP7lK5iNUjQFcL6q0YXrIbowtCMS5HhqlZGZh7phB26VfhlFqFxcn3sSTpN/Dkz5Q8eQOL+ejBSyOo6BGgo4VADFdtg7lqLyYXh8CqKAKuhQn4sCAV/peVEOVdUoryVW8A7lJnC43MEMM0QowpC8T0KyLwKnZg87VdCPt+L+Q3gysUVeJ/Afy66O2oFtR0wc3KBBjzVQBmVfjjg+/8EHJrI07fXV+hrV7/6lT7tciGX6earmjUjIdOaw69ZiT0JaOqDbkWEihYQ1wLtMpFlvSuMFULakZpAzCz3B/elRsR+cs6ZVG1zyuw4lwYv/iioLwy3x0PimxRq5qGFxpLtGjMoS8dDUOuBdoyJlQjhjXEy2gA7Uy+xhafLCw/lnEKaWfDUXBBhMo8dzwstsaz0qloUo1Da7EF2i6+C0PaRBgiZzZAzH7zUfHJBpZnXJ1iVfwj+CVWYU9yGSTpp5F2JhzF2QLczHdFTdE8/Fk8Cbq88dCfHw9D0hRQR2eDCrLNZz5v0OKRYDmSbQonUg9etA5LZQ1YEfsH1if+3BGCbkJ5LhRXstfiTp4DavNYaPpyMvTpk2Agp4PaPx/UloWAD29oLdCHCX2Pc6XtoG0vNcJeSmER2QoX2YuOEHQT4pQCJGTGIe9cEG584YHHWdZozJyJ1vgZaDsyF9Qua1Cb7EGt5omYjF71EizhSNHAPNu5ZDscyM4QdBOr4h5h+/FvQKQocTb9EK5mrMPDk4tRH28NXfh86IOtQQk4MKxxgmHlkoHvhL7A3UJI2+EgNWAJ2QxP2VNsjqtCqDwXaYkktAnbcJf0RN0RJ+iC2WgTckH5OoLyWgyjh7OYyesmjhRVTFhfpsfBI1uwnKzHBvIOPokuxedRx6EignH7kA9q9y5Ds5AHve8iGLx5MHg6A578vrcjl4SICenPHQGkrXCLeo4NkfcgJrQ4cSQFpQcO4vYuP9QJVqDZ1xV6L2dQns6g3F1qmMxuoq9OJqQvd47ACF5UCzyO1cNPcg8HPy1DijgVZUGhuBPgj7q13mj2dkObhyuo5S4wePD7/x6kPxiZoL7MjWqHo9QAl8hmeBG1CDz8E47uL4Fi9wlUCA7ggW8A6r29ofN0Q5v7MlDLXQe3+jlSKJkwpjvePsqIRZ+1gh/RiLVHa7An5DrIj3JwQRSLyg37ULN6ExpWeEHn7nZrwDdniv6J4EohpkfS00bCIcpI8CL1xNKIJsI7/CkhCLtNhO3TEsk7MgmVP0H86BNEPPFa59OycuXQDp23+i/0N+DFQD/FStItAAAAAElFTkSuQmCC" InformativeScreenshot="0q6c_j2obyU6ODnK7acpykQ" Reference="uSP627keFEKD5Z4-_pU8EQ/o9lJke7EeUKtPiyxQn8sTg" Selector="&lt;html app='chrome.exe' title='Google AI Studio' /&gt;" Url="https://aistudio.google.com/prompts/new_chat" Version="V3">
-                                            <uix:TargetApp.SapInfo>
-                                              <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
-                                            </uix:TargetApp.SapInfo>
-                                          </uix:TargetApp>
-                                        </uix:NApplicationCard.TargetApp>
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
-                                      </uix:NApplicationCard>
-                                    </Sequence>
-                                  </TryCatch.Try>
-                                  <TryCatch.Catches>
-                                    <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_4">
-                                      <ActivityAction x:TypeArguments="s:Exception">
-                                        <ActivityAction.Argument>
-                                          <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
-                                        </ActivityAction.Argument>
-                                        <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="450,108" sap2010:WorkflowViewState.IdRef="Sequence_42">
-                                          <sap:WorkflowViewStateService.ViewState>
-                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                            </scg:Dictionary>
-                                          </sap:WorkflowViewStateService.ViewState>
-                                          <ui:Return sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="Return_1" />
-                                        </Sequence>
-                                      </ActivityAction>
-                                    </Catch>
-                                  </TryCatch.Catches>
-                                  <TryCatch.Finally>
-                                    <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_43">
-                                      <sap:WorkflowViewStateService.ViewState>
-                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                        </scg:Dictionary>
-                                      </sap:WorkflowViewStateService.ViewState>
-                                    </Sequence>
-                                  </TryCatch.Finally>
-                                </TryCatch>
-                                <Sequence DisplayName="saving to the yummynepal" sap:VirtualizedContainerService.HintSize="686,2277" sap2010:WorkflowViewState.IdRef="Sequence_44">
-                                  <sap:WorkflowViewStateService.ViewState>
-                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                    </scg:Dictionary>
-                                  </sap:WorkflowViewStateService.ViewState>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Add from JSON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_48" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cxseBqHPDU6HZy86WNYYtg" DesignTimeRectangle="590, 411, 153, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Add from JSON' tag='BUTTON' /&gt;" Guid="bcfe15db-220e-4967-a099-0796ab8e62d4" InformativeScreenshot="0283a57f363f503601f38a754a87ca87.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/nrYayqyxFEO_8rhaimuZeg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                  <uix:NMouseScroll KeyModifiers="{x:Null}" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NMouseScroll.SearchedElement>
-                                      <uix:SearchedElement>
-                                        <uix:SearchedElement.InUiElement>
-                                          <InArgument x:TypeArguments="ui:UiElement" />
-                                        </uix:SearchedElement.InUiElement>
-                                        <uix:SearchedElement.OutUiElement>
-                                          <OutArgument x:TypeArguments="ui:UiElement" />
-                                        </uix:SearchedElement.OutUiElement>
-                                        <uix:SearchedElement.Target>
-                                          <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="aV-cLSt9gUynHKRRPugCTw" DesignTimeRectangle="813, 649, 68, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Cancel' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="9dfe3564-8cb8-4611-b49f-b334d5808b8c" InformativeScreenshot="5b70bb6e8afa9590c58c5989cc6a4f83.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Kd9e_dqr7USuhBN1S_nb5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                        </uix:SearchedElement.Target>
-                                        <uix:SearchedElement.Timeout>
-                                          <InArgument x:TypeArguments="x:Double" />
-                                        </uix:SearchedElement.Timeout>
-                                      </uix:SearchedElement>
-                                    </uix:NMouseScroll.SearchedElement>
-                                  </uix:NMouseScroll>
-                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'TEXTAREA(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
-                                    <uix:NKeyboardShortcuts.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="suq3K_viBEymkw9D7N-D3Q" DesignTimeRectangle="371, 351, 625, 260" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d3c044f8-6b75-48bb-b585-e92946bb9527" InformativeScreenshot="984556ebaaa9e268b3b0e4f9eca3edae.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/KbCAiXq560iQ51ijv3IZuQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NKeyboardShortcuts.Target>
-                                  </uix:NKeyboardShortcuts>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Import menu'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_49" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="p9o9nFg5bUKF1zMJE0CvOQ" DesignTimeRectangle="889, 649, 107, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Import menu' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="afcddede-e33b-4f2a-908b-254f4af7deb6" InformativeScreenshot="9a79f8771798f08703d30fc50a20aee1.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/rIKgxilfPkmzB1Llcx4d0A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                  <uix:NCheckState DisplayName="Check App State '15 item(s), 1 option gr…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,395" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Timeout="120" Version="V5">
-                                    <uix:NCheckState.IfExists>
-                                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_45">
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
+                                          </ui:CommentOut.Body>
+                                        </ui:CommentOut>
                                       </Sequence>
-                                    </uix:NCheckState.IfExists>
-                                    <uix:NCheckState.IfNotExists>
-                                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,25" sap2010:WorkflowViewState.IdRef="Sequence_46">
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
-                                      </Sequence>
-                                    </uix:NCheckState.IfNotExists>
-                                    <uix:NCheckState.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="sY3fJ1XbOUy7gm5Kk2xXqQ" DesignTimeRectangle="384, 587, 16, 16" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p&amp;gt;svg' parentid='radix-_r_3_' tag='svg' /&gt;" Guid="2fe1fe53-09c2-4d22-9974-e6d0e93ec134" InformativeScreenshot="115c80c008ce0a4938a2cba21727238f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/G11606AXak-Z1_luhvc8UA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NCheckState.Target>
-                                  </uix:NCheckState>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click 'Done'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_50" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory" ContentHash="nZhDJ9KoOk-KS-jR5C4D7w" DesignTimeRectangle="824, 649, 57, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' parentid='radix-_r_3_' tag='BUTTON' /&gt;" Guid="3958e9df-a6b4-4671-a4c0-2a5e395f08e0" InformativeScreenshot="7cac8322cc10c40033dcdcde2c3f8ffe.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/-TT2GLVAikuncGX6A0aBNg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Ready for AI'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_51" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="wwTpBLS0lkiIehh4O2JV8Q" DesignTimeRectangle="865, 207, 93, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Ready for AI' tag='BUTTON' /&gt;" Guid="f51463a2-9938-49e0-9829-f8c9a92ddf19" InformativeScreenshot="d7edc667a13a050e6871b571a7a8077f.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/I9ISkqxDT0mhbk9B6lNvDQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,194" sap2010:WorkflowViewState.IdRef="NClick_52" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="HOt9FCQ24k6OwfSabunHZg" DesignTimeRectangle="682, 207, 56, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Verify' tag='BUTTON' /&gt;" Guid="a4bf7cbe-acdf-4d7d-a416-cb23326a1413" InformativeScreenshot="954dae3cca43cc33bb231c024a96e550.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/xKluZDE7u0yeegDS-XcKWQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Done(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,185" sap2010:WorkflowViewState.IdRef="NClick_53" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cTFMKkML9E-6coISmtYjng" DesignTimeRectangle="1127, 207, 53, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' tag='BUTTON' /&gt;" Guid="4d506e53-2b08-4a3c-a8d3-861ca5f6d22c" InformativeScreenshot="0446309e825b5da615e129c4da55f59b.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Dth0dUmWukKpgE1O1lYhgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                </Sequence>
+                                    </Sequence>
+                                  </ActivityAction>
+                                </ui:RetryScope.ActivityBody>
+                                <ui:RetryScope.Condition>
+                                  <ActivityFunc x:TypeArguments="x:Boolean" />
+                                </ui:RetryScope.Condition>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:RetryScope>
+                            </Sequence>
+                          </uix:NCheckState.IfExists>
+                          <uix:NCheckState.IfNotExists>
+                            <Sequence DisplayName="Window still active" sap:VirtualizedContainerService.HintSize="790,90" sap2010:WorkflowViewState.IdRef="Sequence_54">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </uix:NCheckState.IfNotExists>
+                          <uix:NCheckState.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/629" ContentHash="bNwZzLaouEusD1EtgX7xgA" DesignTimeRectangle="1127, 583, 28, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Delete item' tag='BUTTON' /&gt;" Guid="40df093e-f9dc-4585-b3f6-484735fd6d64" InformativeScreenshot="280f30716c591f389391ab974b1d185a.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/XC5FMcP6dkelURj7pji0zg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NCheckState.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NCheckState>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Details'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_77" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/644" ContentHash="AVAP1kjyskiEKsCFJWoYcw" DesignTimeRectangle="188, 284, 69, 38" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='tab' tag='BUTTON' /&gt;" Guid="11029b48-dffc-4d04-bf9a-13cda421cabc" InformativeScreenshot="f79f05e6f5ce9130bac25919705ffd32.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/C4t20A_VHkW72_nRzRLigg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NGetText DisplayName="Get Text Address of Venu" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,143" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" TextString="[Address]" Version="V5">
+                          <uix:NGetText.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/629" ContentHash="vlHIFKJUBUqnGrcSSipVdA" DesignTimeRectangle="438, 479, 223, 38" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' tag='INPUT' class='w-full rounded-lg border border-gray-300 px-3 py-2' placeholder='Jhamsikhel, near the school' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="9162674b-fa92-4641-8468-afc3a399dc91" InformativeScreenshot="91e96792e038c8b142a2eef52c0b1036.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/E2JzPI1Oi0mYzfxLnALC-Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="438, 455, 223, 62" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='LABEL' class='text-sm' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Area / street' /&gt;" Guid="2f83dd35-a1f9-4ae7-b6d4-0fd4b1b72355" SearchSteps="FuzzySelector" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NGetText.Target>
+                        </uix:NGetText>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Area / street *Gairidha…'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_13" InteractionMode="SameAsCard" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Text="[System.Text.RegularExpressions.Regex.Replace(&#xA;    System.Text.RegularExpressions.Regex.Replace(&#xA;        String.Join(&quot; &quot;,&#xA;            System.Text.RegularExpressions.Regex.Replace(&#xA;                System.Text.RegularExpressions.Regex.Replace(Address, &quot;\d+&quot;, &quot;&quot;),&#xA;                &quot;^[,\s]+|[,\s]+$&quot;, &quot;&quot;&#xA;            ).Split({&quot; &quot;c}, System.StringSplitOptions.RemoveEmptyEntries).&#xA;              Distinct(System.StringComparer.OrdinalIgnoreCase)&#xA;        ),&#xA;        &quot;\s*,\s*&quot;, &quot;, &quot;&#xA;    ).Trim(),&#xA;    &quot;\s+&quot;, &quot; &quot;&#xA;)]" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/628" ContentHash="1SE8ToPR2EmeAjjL4NkLNQ" DesignTimeRectangle="438, 391, 223, 38" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' tag='INPUT' class='w-full rounded-lg border border-gray-300 px-3 py-2' placeholder='Jhamsikhel, near the school' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="319816e5-de6c-4394-9545-cd4e18dfd555" InformativeScreenshot="c20dfa6b612b28dbb2c27cbd3d54d6d0.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/-e3VJoZlxkiPZCdpEPTWmw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="438, 367, 223, 62" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='LABEL' class='text-sm' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Area / street' /&gt;" Guid="fb93cc02-1b40-4bea-bd30-c0f4324624e9" SearchSteps="FuzzySelector" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                        <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,315" sap2010:WorkflowViewState.IdRef="NMouseScroll_6" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NMouseScroll.SearchedElement>
+                            <uix:SearchedElement>
+                              <uix:SearchedElement.InUiElement>
+                                <InArgument x:TypeArguments="ui:UiElement" />
+                              </uix:SearchedElement.InUiElement>
+                              <uix:SearchedElement.OutUiElement>
+                                <OutArgument x:TypeArguments="ui:UiElement" />
+                              </uix:SearchedElement.OutUiElement>
+                              <uix:SearchedElement.Target>
+                                <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/802" ContentHash="klUwKhiV5keXzxhJ04RCEw" DesignTimeRectangle="188, 668, 113, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="a2a9bd6e-8903-4051-823c-49a243191a32" InformativeScreenshot="4e7c417c07658423131cd7529b7f4941.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Qj-pzAkkk0OxAPHaSKE_5A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:SearchedElement.Target>
+                              <uix:SearchedElement.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:SearchedElement.Timeout>
+                            </uix:SearchedElement>
+                          </uix:NMouseScroll.SearchedElement>
+                        </uix:NMouseScroll>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" CursorMotionType="[UiPath.UIAutomationNext.Enums.CursorMotionType.Smooth]" DisplayName="Click save" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_78" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/802" ContentHash="klUwKhiV5keXzxhJ04RCEw" DesignTimeRectangle="188, 668, 113, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="a2a9bd6e-8903-4051-823c-49a243191a32" InformativeScreenshot="4e7c417c07658423131cd7529b7f4941.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Qj-pzAkkk0OxAPHaSKE_5A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Google Images" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1114" sap2010:WorkflowViewState.IdRef="NApplicationCard_8" InteractionMode="DebuggerApi" ScopeGuid="93d4db03-8154-4937-ad0e-b1fbd30d1868" Version="V2">
+                          <uix:NApplicationCard.Body>
+                            <ActivityAction x:TypeArguments="x:Object">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,910" sap2010:WorkflowViewState.IdRef="Sequence_50">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'TEXTAREA ti6dpd'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,369" sap2010:WorkflowViewState.IdRef="NTypeInto_14" InteractionMode="SameAsCard" ScopeIdentifier="93d4db03-8154-4937-ad0e-b1fbd30d1868" Text="[string.Format(&quot;{0}[k(enter)]&quot;, RestaurantName &amp; Address)]" Version="V5">
+                                  <uix:NTypeInto.Target>
+                                    <uix:TargetAnchorable BrowserURL="google.com/imghp" ContentHash="p5g3nRvlG0C9HxNcLS05LA" DesignTimeRectangle="447, 274, 447, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TEXTAREA' /&gt;" Guid="d6392a99-c7b6-4ad3-b12f-6896e5f2f9c1" InformativeScreenshot="eabfa323ba2a12d0963e9995f044f8ae.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/c-rbTG4u_k-uE2_0k_FJkw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google Images' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                  </uix:NTypeInto.Target>
+                                  <uix:NTypeInto.VerifyOptions>
+                                    <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <InArgument x:TypeArguments="x:Boolean" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      <uix:VerifyExecutionTypeIntoOptions.Target>
+                                        <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="cHR0e06CUEKOVgxGZ1buWg" DesignTimeRectangle="8, 243, 1351, 2301" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='rcnt' tag='DIV' /&gt;" Guid="21679ee1-deef-4413-b6b9-d2a5eaeed7b7" InformativeScreenshot="37d5d3f0e0b03fafaf199b438de4d2c9.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/eUtAL-CWzk-gxhfAlAcqag" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Jimbu Thakali by Capital Grill, Jhamsikhel777 Jhamsikhel Road, Lalitpur, Bagmati Province 44600 - Google Search' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Target>
+                                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                        <InArgument x:TypeArguments="x:Double" />
+                                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                    </uix:VerifyExecutionTypeIntoOptions>
+                                  </uix:NTypeInto.VerifyOptions>
+                                </uix:NTypeInto>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DelayBefore="3" DisplayName="Right Click on image" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_81" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="[UiPath.UIAutomationNext.Enums.NMouseButton.Right]" ScopeIdentifier="93d4db03-8154-4937-ad0e-b1fbd30d1868" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="4-YksL2inkK5I1BOt1TsNw" DesignTimeRectangle="33, 254, 252, 145" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='HsbbGb' tag='IMG' /&gt;" Guid="6a88cba5-2e34-4dc5-8378-6abad8da1705" InformativeScreenshot="1fe514aaf3cd4b4a6446146733ea28ad.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/cIOBzfcaz0CFl9Yxcu6baQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='KIMCHI THE RESTAURANT Pimbahal Marg, Lalitpur, Bagmati Province 44600 - Google Search' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                  </uix:NClick.Target>
+                                </uix:NClick>
+                                <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Copy image address'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_82" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="93d4db03-8154-4937-ad0e-b1fbd30d1868" Version="V5">
+                                  <uix:NClick.Target>
+                                    <uix:TargetAnchorable BrowserURL="google.com/search" ContentHash="ftczxKJVcE6xIsCkORhbXQ" DesignTimeRectangle="24, 368, 320, 28" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Copy image address' role='menu item' /&gt;" Guid="2cfb690c-a23b-4f44-9d2c-c016a9ded0ae" InformativeScreenshot="e6c53909f321e0a367a2b4fe9ec9e9e7.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/D0uX4cMMYEmUBKvesDDDHg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' idx='*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                  </uix:NClick.Target>
+                                </uix:NClick>
                               </Sequence>
                             </ActivityAction>
-                          </ui:RetryScope.ActivityBody>
-                          <ui:RetryScope.Condition>
-                            <ActivityFunc x:TypeArguments="x:Boolean" />
-                          </ui:RetryScope.Condition>
-                        </ui:RetryScope>
+                          </uix:NApplicationCard.Body>
+                          <uix:NApplicationCard.OCREngine>
+                            <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                              <ActivityFunc.Argument>
+                                <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                              </ActivityFunc.Argument>
+                            </ActivityFunc>
+                          </uix:NApplicationCard.OCREngine>
+                          <uix:NApplicationCard.TargetApp>
+                            <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="rQrvIKkU8keY6pV9nvGnMg" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxEAAAsRAX9kX5EAAATcSURBVFhHxZd5bJNlHMcZTNdjZbJANhBPMiMOs5GIRkKUQ3YwHOeYIoFxT6IyIUaNSPiHcSxqFGQoiAuwGFBgU45sXXeUsTlGO3RAWIIwyCJBjTsowrb2/ZjnrX3XPm83SsDwSb5/tP09v9+3z/30A/qFqERgHVBJ74jfRIyIldsHle6LIMoCTsuVQkC0EW3lfCEbePw2/zZURA6RS87fp4HpQJuc6S4QuUROuU5QA6LbgnPiOGzeAPMyIWk8TBaaCJMnwbw3UPI2o9TUyq380Q2JXFy41NPogEWzIG2ct3DyeEia4C2eNBmSUiA5DSU1Hc+UGbgXrUD59YycxUdAT/gXF+Ok7/b9G2Duc5A+1qsUYWACJInikyA5GVLSIHUaSup0PFMzcKfPVeXZsVvOJhA1tDnhb0A/4Qrfh+x4r4HZL9zewJSZgQZWfgCuG3JWgagVYEA/7iVvQ+5wWPMEZD8LC0ZD5hjvMKS+BEkvew2kJKOkiu6fhidtlmagj+I+1PngMxC4zq8Vwz4L5A2DLbGwJg4WJ8LSBHhzBliPgut6T7zLBVYbnqxleKbOCaW4QNRUDYhdK5CqOK+BXdE9BnKegV1rAgvLuFwohftDKe4jURgQW2cPf/8ItQawmeBIJByIgq+HwHfLA8LuEev0k+/iUmgwQb0Jys1QaoZDw6FTv0DuAZXCQCDnRvYYqDXBcROce0+O0qi/3Iua4VSzosnR7OFqqyI3VydgAEqDAeW0CRrM4DSDwwztdjlMIzG3F61XdNpuD8lABIrogdMW1YDSEAmdzXKYhq5wMAkDuYRmwON8QDMgiqvqvCyHaeiK9aH8IB2pN+AYgOJ8ELfTSKfTyD9OA10dVXKYhkickOshIdf9nzwk5op/7NOdGmgcgdsRTtupcFyOCK7Uh/PnlVVymEa+XSHf7vGT+KyQ+mXoBgKWYfelLG6d6q8auFYfrhpwOgbT7W71D+uTjpsw7hN9L4jVIaEuw4CNqKv1EC0nw2isC+OXuv5Yf+7PNzURFJ3P9A/rk89qXDy96QZxeR3Eb7zFqA1dxG/slMME6kak24qdDY9RVNuPY7VhFNaEsf6EkdXV0exsyuF6d4ccHsC2My0M2XaeoVsuEbP1N5789C9GbrrJh0e65FCBuhXrDqP29grVQEFNGJ+fGEBO9UDm22N5tWoEybUz+f5qCW3dLv8mFP9+gVfKj2IoPMDAnSeJ3t6oGYjLa6elTbcEtcNISHccV1zMYW11BCuPRzLd/jATq55iTOVoHrWlEGNLJ9qWgcW6kKHlKzGWvIXh8EcYDmzF8EM+xj2Hify2gugdJ4nZeoG1VUHnT8BxrJuMgr1Ny5hpj+XFqnier0wgrnw8sbbZDLZlMKhsHlFlCzGXZhNZuhzzsVUYD+VhLNqEcd8eLAU2TLtLGHvwrJxWoLuQCAW9kn3R9I5qIKFiTI+Bstc0AxbrEs2A6aePNQPGwoPMqWigrdMtp+z1SiYU9FJa1+pgXM3rDLOlMahsLg+pxRcQVZaFpXQJFutiLCUriDy6GnPxemKKCthyvklO46PXS6lPuvng48gfdWSf/YpR1e8SVTZfNTHQupAoaxaPlOeQ6Shgb0s9bV235KY+bnst9+8J3XDcBXf0MPHpvj7N/HXfHqey/pfn+b9CSGaGdBXBYQAAAABJRU5ErkJggg==" InformativeScreenshot="212b33c8cd009d9c5e2479775df5c474.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/TE7wrx7m2kKcOGSCT8B8og" Selector="&lt;html app='chrome.exe' title='Google Images' /&gt;" Url="https://www.google.com/imghp?hl=en&amp;authuser=0" Version="V3">
+                              <uix:TargetApp.SapInfo>
+                                <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                              </uix:TargetApp.SapInfo>
+                            </uix:TargetApp>
+                          </uix:NApplicationCard.TargetApp>
+                        </uix:NApplicationCard>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Photos'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_79" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/644" ContentHash="Uvq7DQP0Sk-G0UistrF4sw" DesignTimeRectangle="394, 268, 70, 38" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Photos' aria-role='tab' tag='BUTTON' /&gt;" Guid="a55bd5a4-dfbb-41b3-8e16-1cf189051c97" InformativeScreenshot="cbb1aa9f2f7e4ff39f48b53f9f1ede1c.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/9XIeXMIDbESyB1zluHfgDQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts 'INPUT(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,329" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" InteractionMode="HardwareEvents" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                          <uix:NKeyboardShortcuts.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/644" ContentHash="Q2RcLbAhEEqF3On9XWn4dA" DesignTimeRectangle="220, 481, 829, 38" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;section&amp;gt;div&amp;gt;div&amp;gt;input' tag='INPUT' /&gt;" Guid="cacd3946-5fa6-4d17-8157-55630bfe2981" InformativeScreenshot="89250f6b532828dce3dd1449ff4fb9b3.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/MLEwt9QD406JkUMJu4QGbQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NKeyboardShortcuts.Target>
+                        </uix:NKeyboardShortcuts>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add link'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_80" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/644" ContentHash="GcPV1FdXJkalOE43A2Xogg" DesignTimeRectangle="1057, 481, 105, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Add link' tag='BUTTON' /&gt;" Guid="99711c4e-438e-4e59-a3e3-0a58840caa5f" InformativeScreenshot="dd69bf8af2a40668b6e787146d2f4151.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/hLhdsAXTO0y_QutHPZvxtA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_86" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="HOt9FCQ24k6OwfSabunHZg" DesignTimeRectangle="682, 207, 56, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Verify' tag='BUTTON' /&gt;" Guid="a4bf7cbe-acdf-4d7d-a416-cb23326a1413" InformativeScreenshot="954dae3cca43cc33bb231c024a96e550.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/xKluZDE7u0yeegDS-XcKWQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Publish'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_83" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/644" ContentHash="_Y_BkyYDCUC7cssBVHyOPA" DesignTimeRectangle="997, 208, 63, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Publish' tag='BUTTON' /&gt;" Guid="7a717e62-a6e8-4abd-b565-9a5f39b8838a" InformativeScreenshot="8c8e4aac12db569e3277fd597dc9d471.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/yYLXtz2MvkqSuybOuWCSfg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Done(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,185" sap2010:WorkflowViewState.IdRef="NClick_84" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cTFMKkML9E-6coISmtYjng" DesignTimeRectangle="1127, 207, 53, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' tag='BUTTON' /&gt;" Guid="4d506e53-2b08-4a3c-a8d3-861ca5f6d22c" InformativeScreenshot="0446309e825b5da615e129c4da55f59b.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Dth0dUmWukKpgE1O1lYhgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
                       </Sequence>
                     </TryCatch.Try>
                     <TryCatch.Catches>
@@ -963,39 +1151,23 @@
                           <ActivityAction.Argument>
                             <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
                           </ActivityAction.Argument>
-                          <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="756,601" sap2010:WorkflowViewState.IdRef="Sequence_24">
+                          <Sequence DisplayName="Catch" sap:VirtualizedContainerService.HintSize="486,245" sap2010:WorkflowViewState.IdRef="Sequence_24">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="722,194" sap2010:WorkflowViewState.IdRef="NClick_40" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Verify'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,185" sap2010:WorkflowViewState.IdRef="NClick_40" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
                               <uix:NClick.Target>
                                 <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="HOt9FCQ24k6OwfSabunHZg" DesignTimeRectangle="682, 207, 56, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Verify' tag='BUTTON' /&gt;" Guid="a4bf7cbe-acdf-4d7d-a416-cb23326a1413" InformativeScreenshot="954dae3cca43cc33bb231c024a96e550.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/xKluZDE7u0yeegDS-XcKWQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                               </uix:NClick.Target>
                             </uix:NClick>
-                            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="722,347" sap2010:WorkflowViewState.IdRef="CommentOut_2">
-                              <ui:CommentOut.Body>
-                                <Sequence DisplayName="Ignored activities" sap:VirtualizedContainerService.HintSize="650,245" sap2010:WorkflowViewState.IdRef="Sequence_27">
-                                  <sap:WorkflowViewStateService.ViewState>
-                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                    </scg:Dictionary>
-                                  </sap:WorkflowViewStateService.ViewState>
-                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Done(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,185" sap2010:WorkflowViewState.IdRef="NClick_39" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d786462b-1654-4a09-8ad9-c1705c214a66" Version="V5">
-                                    <uix:NClick.Target>
-                                      <uix:TargetAnchorable BrowserURL="yummynepal.com/directory/780" ContentHash="cTFMKkML9E-6coISmtYjng" DesignTimeRectangle="1127, 207, 53, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Done' tag='BUTTON' /&gt;" Guid="4d506e53-2b08-4a3c-a8d3-861ca5f6d22c" InformativeScreenshot="0446309e825b5da615e129c4da55f59b.jpg" Reference="uSP627keFEKD5Z4-_pU8EQ/Dth0dUmWukKpgE1O1lYhgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Yummy Nepal — Restaurant POS &amp;amp; QR Menu Ordering Platform' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                                    </uix:NClick.Target>
-                                  </uix:NClick>
-                                </Sequence>
-                              </ui:CommentOut.Body>
-                            </ui:CommentOut>
                           </Sequence>
                         </ActivityAction>
                       </Catch>
                     </TryCatch.Catches>
                     <TryCatch.Finally>
-                      <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="756,25" sap2010:WorkflowViewState.IdRef="Sequence_25">
+                      <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="486,25" sap2010:WorkflowViewState.IdRef="Sequence_25">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">False</x:Boolean>

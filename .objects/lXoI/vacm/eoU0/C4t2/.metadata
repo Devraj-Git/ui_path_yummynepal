@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Details",
+  "Type": "Element",
+  "Id": "C4t20A_VHkW72_nRzRLigg",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/C4t20A_VHkW72_nRzRLigg",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-29T14:35:02.5008769Z",
+  "Updated": "2026-12-29T14:35:02.5008769Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Photos",
+  "Type": "Element",
+  "Id": "9XIeXMIDbESyB1zluHfgDQ",
+  "Reference": "uSP627keFEKD5Z4-_pU8EQ/9XIeXMIDbESyB1zluHfgDQ",
+  "ParentRef": "uSP627keFEKD5Z4-_pU8EQ/eoU0FiwUEEeb9iETu3Zcsg",
+  "Created": "2026-12-29T13:58:59.8160821Z",
+  "Updated": "2026-12-29T13:58:59.8160821Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

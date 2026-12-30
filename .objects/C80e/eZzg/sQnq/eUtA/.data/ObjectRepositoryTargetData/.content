@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cHR0e06CUEKOVgxGZ1buWg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" DesignTimeRectangle="8, 243, 1351, 2301" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='rcnt' tag='DIV' /&gt;" Guid="21679ee1-deef-4413-b6b9-d2a5eaeed7b7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Jimbu Thakali by Capital Grill, Jhamsikhel777 Jhamsikhel Road, Lalitpur, Bagmati Province 44600 - Google Search' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="37d5d3f0e0b03fafaf199b438de4d2c9.jpg" xmlns="">0SqF-VVYL3kSNYMdWA-vK_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
